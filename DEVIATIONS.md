@@ -51,3 +51,20 @@ No result and no number changed.
 Robert noted that the axis "still to come" counted down. In the paper, Figure 1 (right) and Figure 2 now show the pass or loop after which the
 push was given, counting up; one sentence on Huginn names the loops to match. In the film, the scene with all five models keeps the countdown
 (the models differ in length) and now marks "early push" and "late push" and says that the steps are not to scale. No result and no number changed.
+
+## 27 December 2026: revision after an internal review
+Seven Claude agents reviewed the paper before a deposit on HAL (clarity, French metadata, numbers, citations, plans, methods, domain). No
+verdict changed and no model was run. New re-analyses of stored results are in `review/recheck.py` (output `review/recheck.json`), all
+exploratory. No frozen file changed. What changed in the paper:
+- Title "Loops rebuild the guard" became "Loops undo the push". The claim is now limited to an early refusal push in the five language models.
+- Omitted results added: small carry networks keep 46% to 100% of an average push; Ouro's final state stays displaced; random pushes remove
+  most of the guard in Ouro 2.6B; single random draws; the full removal table of study 2c that PLAN2c.md had promised; the rule guard in Ouro.
+- Study 3: many items were repeats of the same question or had appeared in calibration; the rows behind S4 missed the 95% validity check;
+  the part of S1 on another problem's state after pass 1 also failed (83%). S1 to S5 keep their verdicts.
+- Table of hypotheses: full criteria. H3b was met with exactly the required 5 of 6 groups; one group had no pair.
+- Prior work corrected (Simmons used the Thinking versions of Ouro; Xu and Sato: passes grow with depth, not size) and five references added
+  or used more fully, among them Zhu et al. 2026, who found that a pushed fact can survive in the same 26B model.
+- Limitations: the plans were not registered with an outside service.
+`study2b/HYPOTHESES_LOCKED.sha256` refers to the draft of PLAN2b.md. That draft was restored from the session log, its hash matches, and it is
+kept as `study2b/PLAN2b.locked.md`. Only the header and the section "Technical choices" were added to the plan later.
+Film: title, the rule card with two spoken lines, one line on written notes, and a note in the dot scene that only one direction is shown.

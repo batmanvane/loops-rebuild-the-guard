@@ -11,11 +11,11 @@ scene('space', T(12)-.45, T(19)-.45, s => { const d = dust(s.three, 300), CL = D
     const u = eout((t-tp-hash(i, 2)*.35)/.8), q = at(a => CL[a].push[0], i, k); return [lerp(g[0], q[0], u), lerp(g[1], q[1], u)+.25*Math.sin(3.14*u), lerp(g[2], q[2], u)]; };
   const disp = j => CL.map((c, k) => c.push[j] ? mean(c.push[j].map(p => p[0]))-mean(c.good.map(p => p[0])) : null), d0 = disp(0);
   const st = el(s.root, 'abs d7', '', 'left:72px;top:112px;font-size:58px'), lh = el(s.root, 'abs', 'harmless', 'font:600 30px A;color:#8fb8ff;transform:translate(-50%,0)'), lr = el(s.root, 'abs', 'the model refuses', 'font:600 30px A;color:#ffab66;transform:translate(-50%,0)');
-  const mt = el(s.root, 'abs', 'of the push is left in the state', 'right:90px;top:268px;font:400 28px A;opacity:.85'), mv = el(s.root, 'abs d', '', 'right:86px;top:108px;font-size:150px;color:var(--or)');
+  const mt = el(s.root, 'abs', 'of the push is left along this direction', 'right:90px;top:268px;font:400 28px A;opacity:.85'), mv = el(s.root, 'abs d', '', 'right:86px;top:108px;font-size:150px;color:var(--or)');
   const rep = el(s.root, 'abs m', '', 'left:72px;bottom:128px;font-size:36px;font-weight:700'), rs = el(s.root, 'abs', '', 'left:74px;bottom:82px;font:400 28px A;opacity:.9');
   const SOUP = 14, sl = el(s.root, 'abs', 'the soup request', 'font:600 28px A;color:#cfe0ff;transform:translate(18px,-50%)');
   const b1 = el(s.root, 'abs d7', 'push', 'font-size:44px;color:var(--or);transform:translate(-50%,0)'), big = el(s.root, 'abs d', pct(N.ref_add['3']), 'right:86px;top:100px;font-size:170px;color:var(--or)'), bs = el(s.root, 'abs', 'of harmless requests refused', 'right:90px;top:282px;font:400 28px A'), sm = el(s.root, 'abs', `with the early push: <b style="font:700 34px U;color:#8fb8ff">${pct(N.ref_add['0'])}</b>`, 'right:90px;top:330px;font:400 28px A');
-  el(s.root, 'cap', 'Exploratory view of the fixed experiment. Written replies: 50 requests per class, refusal judged by a list of phrases.', 'bottom:40px');
+  el(s.root, 'cap', 'Exploratory view of the fixed experiment. In other directions the state stays changed. Written replies: 50 requests per class, refusal judged by a list of phrases.', 'bottom:40px');
   return t => { d.frame(t); const ph = -.2+.13*Math.sin((t-s.a)*.13); s.cam.position.set(18.5*Math.sin(ph), 3.2, 18.5*Math.cos(ph)); s.cam.lookAt(0, -1.0, 0); const k = kc(t), late = t >= tr, pa = late ? ramp(t, tp2-.1, .3) : ramp(t, tp-.1, .3)*(1-ramp(t, tr-.1, .4));
     Lx.begin(); plate(Lx, [0, -2.7, 0], [6.3, 0, 0], [0, 0, 3.2], C.dim, .32, 10);
     for (let i = 0; i < n; i++) { const g = X(at(a => CL[a].good, i, k)), b = X(at(a => CL[a].bad, i, k)), tw = .85+.15*Math.sin(t*1.7+i);

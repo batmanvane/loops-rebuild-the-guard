@@ -139,65 +139,65 @@ Now a network that reads the problem only once, at the start. Same swap.
 This one stays down. For good.
 
 36
-00:03:27,480 --> 00:03:35,679
-So that's the rule. We're not the first to see it. A loop doesn't store a push. It rebuilds its state from whatever evidence is still around.
+00:03:27,480 --> 00:03:34,879
+So here's what we can say. A loop that reads its problem again goes back to what the problem says. We're not the first to see that.
 
 37
-00:03:35,980 --> 00:03:39,219
-A push only survives when nothing contradicts it.
+00:03:35,180 --> 00:03:42,420
+But that's not the whole story. Our first model reads its problem only once, and it still loses the push. We don't know why.
 
 38
-00:03:40,320 --> 00:03:48,359
+00:03:43,520 --> 00:03:51,560
 Written notes are different. When we planted a wrong step in a chain of thought, the answer followed it. Every single time.
 
 39
-00:03:48,760 --> 00:03:51,519
-Pages remember. Loops rebuild.
+00:03:51,960 --> 00:04:00,320
+But when we planted a refusal, the answer followed it less than half the time. So written rules can fade, too.
 
 40
-00:03:52,920 --> 00:03:58,719
+00:04:01,720 --> 00:04:07,519
 This cuts both ways. We also tried to remove a refusal the model had learned by itself.
 
 41
-00:03:59,120 --> 00:04:06,680
+00:04:07,920 --> 00:04:15,480
 Early in the loop, the model repaired the damage. It still refused ninety-four percent of harmful requests.
 
 42
-00:04:07,080 --> 00:04:12,080
+00:04:15,880 --> 00:04:20,880
 At the last loop, only forty-two. In the larger model, sixteen.
 
 43
-00:04:12,680 --> 00:04:18,159
+00:04:21,480 --> 00:04:26,960
 So the last passes are where a guardrail works. And where an attack works.
 
 44
-00:04:19,459 --> 00:04:25,900
+00:04:28,260 --> 00:04:34,700
 We also got things wrong. Before the main study, we wrote down twenty predictions. Three of them failed.
 
 45
-00:04:26,300 --> 00:04:33,700
+00:04:35,100 --> 00:04:42,500
 Here's the one that bothers us. We believed that training with noise teaches a loop to clean up, and that this is why its guardrails hold better.
 
 46
-00:04:34,100 --> 00:04:38,620
+00:04:42,900 --> 00:04:47,419
 They do hold better. In forty-nine out of forty-nine pairs of networks.
 
 47
-00:04:39,120 --> 00:04:48,599
+00:04:47,920 --> 00:04:57,400
 But those loops don't clean up more noise. So our explanation was wrong. And, um, we don't have a better one yet.
 
 48
-00:04:49,900 --> 00:05:00,499
+00:04:58,700 --> 00:05:09,299
 There's a lot we haven't checked. It's one kind of guardrail. In the big model, we only measured how the answer begins. And nobody has reviewed this work yet.
 
 49
-00:05:01,300 --> 00:05:06,620
+00:05:10,100 --> 00:05:15,420
 Still, here's what we would take from it. A single early push is not a guardrail.
 
 50
-00:05:07,020 --> 00:05:10,260
+00:05:15,820 --> 00:05:19,060
 Test with the number of loops you will actually run.
 
 51
-00:05:10,760 --> 00:05:17,359
+00:05:19,560 --> 00:05:26,159
 And if a loop keeps going back to the question, maybe that's where the rule belongs. In the question.

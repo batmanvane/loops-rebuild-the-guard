@@ -212,13 +212,13 @@
  {
   "scene": "rule",
   "tone": "normal",
-  "text": "So that's the rule. We're not the first to see it. A loop doesn't store a push. It rebuilds its state from whatever evidence is still around.",
+  "text": "So here's what we can say. A loop that reads its problem again goes back to what the problem says. We're not the first to see that.",
   "pause": 0.5
  },
  {
   "scene": "rule",
   "tone": "normal",
-  "text": "A push only survives when nothing contradicts it.",
+  "text": "But that's not the whole story. Our first model reads its problem only once, and it still loses the push. We don't know why.",
   "pause": 1.3
  },
  {
@@ -230,7 +230,7 @@
  {
   "scene": "pagecmp",
   "tone": "normal",
-  "text": "Pages remember. Loops rebuild.",
+  "text": "But when we planted a refusal, the answer followed it less than half the time. So written rules can fade, too.",
   "pause": 1.6
  },
  {

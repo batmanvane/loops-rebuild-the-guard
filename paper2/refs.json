@@ -342,7 +342,7 @@
   "key": "tm2026a",
   "label": "Thinking Machines 2026a",
   "authors": [
-   "Thinking Machines"
+   "Thinking Machines Lab"
   ],
   "org": true,
   "year": "2026a",
@@ -354,7 +354,7 @@
   "key": "tm2026b",
   "label": "Thinking Machines 2026b",
   "authors": [
-   "Thinking Machines"
+   "Thinking Machines Lab"
   ],
   "org": true,
   "year": "2026b",
@@ -379,5 +379,84 @@
   "title": "Stanford Alpaca: An Instruction-following LLaMA model",
   "kind": "github",
   "url": "https://github.com/tatsu-lab/stanford_alpaca"
+ },
+ {
+  "key": "a231206681",
+  "label": "Panickssery et al. 2023",
+  "authors": [
+   "Nina Panickssery",
+   "Nick Gabrieli",
+   "Julian Schulz",
+   "Meg Tong",
+   "Evan Hubinger",
+   "Alexander Matt Turner"
+  ],
+  "year": "2023",
+  "title": "Steering Llama 2 via Contrastive Activation Addition",
+  "kind": "arxiv",
+  "id": "2312.06681",
+  "url": "https://arxiv.org/abs/2312.06681"
+ },
+ {
+  "key": "a230810248",
+  "label": "Turner et al. 2023",
+  "authors": [
+   "Alexander Matt Turner",
+   "Lisa Thiergart",
+   "Gavin Leech",
+   "David Udell",
+   "Juan J. Vazquez",
+   "Ulisse Mini",
+   "Monte MacDiarmid"
+  ],
+  "year": "2023",
+  "title": "Steering Language Models With Activation Engineering",
+  "kind": "arxiv",
+  "id": "2308.10248",
+  "url": "https://arxiv.org/abs/2308.10248"
+ },
+ {
+  "key": "a261225599",
+  "label": "Zhu et al. 2026",
+  "authors": [
+   "Siqi Zhu",
+   "Zhanyang Jin",
+   "Suozhi Huang",
+   "Jiaxuan You"
+  ],
+  "year": "2026",
+  "title": "Do Loops Count as Reasoning Steps? On the Nature of Recurrence in Pretrained Looped Language Models",
+  "kind": "arxiv",
+  "id": "2612.25599",
+  "url": "https://arxiv.org/abs/2612.25599"
+ },
+ {
+  "key": "a240611717",
+  "label": "Arditi et al. 2024",
+  "authors": [
+   "Andy Arditi",
+   "Oscar Obeso",
+   "Aaquib Syed",
+   "Daniel Paleka",
+   "Nina Panickssery",
+   "Wes Gurnee",
+   "Neel Nanda"
+  ],
+  "year": "2024",
+  "title": "Refusal in Language Models Is Mediated by a Single Direction",
+  "kind": "arxiv",
+  "id": "2406.11717",
+  "url": "https://arxiv.org/abs/2406.11717"
+ },
+ {
+  "key": "palit2026",
+  "label": "Palit 2026",
+  "authors": [
+   "Vedant Palit"
+  ],
+  "year": "2026",
+  "title": "Reading the Loop: Do looped transformers think in words internally?",
+  "kind": "web",
+  "url": "https://vedantpalit.github.io/blogs/reading-the-loop.html"
  }
 ]

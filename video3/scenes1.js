@@ -29,7 +29,7 @@ scene('soup', 0, tTitle+.95, s => { const r = s.root, so = D.soup; tag(s, 'REAL 
     op(boxes, ramp(t, F(2, .12), .4), 0); op(push, ramp(t, F(2, .5), .3), 12*(1-ramp(t, F(2, .5), .3))); push.style.left = (120+990*(1-ease((t-F(3, .12))/.7)))+'px'; op(q, ramp(t, T(4)+.1, .35), 18*(1-ramp(t, T(4)+.1, .35))); }; }, { card: true });
 // =================== 2  title ===================
 scene('title', tTitle, T(5)-.3, s => { const d = dust(s.three), L = new Lines(3000, s.three), o = new Pts(420, s.three); s.cam.position.set(1.2, .2, 17); s.cam.lookAt(1.6, 0, 0);
-  const h = el(s.root, 'abs d glow', 'LOOPS REBUILD<br>THE GUARD', 'left:72px;top:598px;font-size:124px'), sub = el(s.root, 'abs', 'What happens to a guardrail inside a looped transformer', 'left:78px;top:880px;font:600 34px A;color:var(--y)');
+  const h = el(s.root, 'abs d glow', 'LOOPS UNDO<br>THE PUSH', 'left:72px;top:598px;font-size:124px'), sub = el(s.root, 'abs', 'What happens to a guardrail inside a looped transformer', 'left:78px;top:880px;font:600 34px A;color:var(--y)');
   return (t, x) => { d.frame(t); const P = mkPath({ cx: 4.6, cy: .9, R: 3.1, n: 34, m: 1 }), u = x*.33+.1; L.begin(); drawPlates(L, P, { u0: u%1, h: 1.0, base: .3 }); L.done(); drawOrb(o, P, { u, orange: Math.max(0, 1-x/3.2), tail: .16, r: .4 });
     op(h, ramp(x, .7, .6), 26*(1-eout((x-.7)/.8))); op(sub, ramp(x, 1.5, .6), 0); }; }, { fi: 0, fo: .4 });
 // =================== 3  one token, one trip; notes on a page ===================

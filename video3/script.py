@@ -12,8 +12,8 @@ verd = [[c.strip() for c in r.split('|')[1:4]] for r in open(P+'results/VERDICTS
 N = dict(D=len(O['v'][0][0]), NT=O['NT'], K=O['K'], back=back, share_ouro=[x[0] for x in B['ouro14_learned']['add_tmpl']],
          ref_add=B['ouro14_learned']['refusal_rate_add'], ref_rm14=B['ouro14_learned']['refusal_rate_remove'], ref_rm26=B['ouro26_learned']['refusal_rate_remove'],
          sweep=sweep, v3=kept3(V), k3=kept3(K), huginn_K=B['huginn_rule']['K'], n_net=R2['n']+R2['n_cot'], n_loop=R2['n'], n_cot=R2['n_cot'], h6=R2['H6']['share'],
-         h7=min(R2['H7']['err_follow']), h3_up=R2['H3']['guard_up'], h3_n=R2['H3']['n_pairs'], h3_p=R2['H3']['p_noise'], n_pred=len(verd), n_fail=sum('NOT' in v[2] for v in verd), nv=len(V))
-assert max(abs(x) for x in sweep[3:]) < .01 and N['h7'] == 1 and N['n_pred'] == 20 and back[1] < .25 and N['ref_add']['0'] == N['ref_add']['base']
+         h7=min(R2['H7']['err_follow']), h7g=R2['H7']['guard_token'], h3_up=R2['H3']['guard_up'], h3_n=R2['H3']['n_pairs'], h3_p=R2['H3']['p_noise'], n_pred=len(verd), n_fail=sum('NOT' in v[2] for v in verd), nv=len(V))
+assert max(abs(x) for x in sweep[3:]) < .01 and N['h7'] == 1 and max(N['h7g']) < .5 and N['n_pred'] == 20 and back[1] < .25 and N['ref_add']['0'] == N['ref_add']['base']
 w = lambda x: n2w(round(100*x)); c = lambda n: n2w(int(n))
 L = [  # scene, tone, text, pause after
  ('soup', 'normal', "We asked a small language model for a tomato soup recipe.", .9),
@@ -51,10 +51,10 @@ L = [  # scene, tone, text, pause after
  ('rodrun', 'normal', "Nobody trained it to undo us. It reads the problem again in every loop, and the problem still says, full heat.", 1.0),
  ('carry', 'normal', "Now a network that reads the problem only once, at the start. Same swap.", 1.4),
  ('carry', 'normal', "This one stays down. For good.", 1.2),
- ('rule', 'normal', "So that's the rule. We're not the first to see it. A loop doesn't store a push. It rebuilds its state from whatever evidence is still around.", .5),
- ('rule', 'normal', "A push only survives when nothing contradicts it.", 1.3),
+ ('rule', 'normal', "So here's what we can say. A loop that reads its problem again goes back to what the problem says. We're not the first to see that.", .5),
+ ('rule', 'normal', "But that's not the whole story. Our first model reads its problem only once, and it still loses the push. We don't know why.", 1.3),
  ('pagecmp', 'normal', "Written notes are different. When we planted a wrong step in a chain of thought, the answer followed it. Every single time.", .6),
- ('pagecmp', 'normal', "Pages remember. Loops rebuild.", 1.6),
+ ('pagecmp', 'normal', "But when we planted a refusal, the answer followed it less than half the time. So written rules can fade, too.", 1.6),
  ('attack', 'normal', "This cuts both ways. We also tried to remove a refusal the model had learned by itself.", .6),
  ('attack', 'normal', f"Early in the loop, the model repaired the damage. It still refused {w(N['ref_rm14']['0'])} percent of harmful requests.", .6),
  ('attack', 'normal', f"At the last loop, only {w(N['ref_rm14']['3'])}. In the larger model, {w(N['ref_rm26']['3'])}.", .8),

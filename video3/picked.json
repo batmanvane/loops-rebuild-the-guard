@@ -352,22 +352,22 @@
  {
   "scene": "rule",
   "tone": "normal",
-  "text": "So that's the rule. We're not the first to see it. A loop doesn't store a push. It rebuilds its state from whatever evidence is still around.",
+  "text": "So here's what we can say. A loop that reads its problem again goes back to what the problem says. We're not the first to see that.",
   "pause": 0.5,
-  "file": "../video3/takes/35_42.wav",
-  "dur": 8.0,
+  "file": "../video3/takes/35_7.wav",
+  "dur": 7.2,
   "err": 0.0,
-  "heard": "So that's the rule. We're not the first to see it. A loop doesn't store a push. It rebuilds its state from whatever evidence is still around."
+  "heard": "So here's what we can say. A loop that reads its problem again goes back to what the problem says. We're not the first to see that."
  },
  {
   "scene": "rule",
   "tone": "normal",
-  "text": "A push only survives when nothing contradicts it.",
+  "text": "But that's not the whole story. Our first model reads its problem only once, and it still loses the push. We don't know why.",
   "pause": 1.3,
-  "file": "../video3/takes/36_42.wav",
-  "dur": 3.04,
+  "file": "../video3/takes/36_11.wav",
+  "dur": 7.04,
   "err": 0.0,
-  "heard": "A push only survives when nothing contradicts it."
+  "heard": "But that's not the whole story. Our first model reads its problem only once, and it still loses the push. We don't know why."
  },
  {
   "scene": "pagecmp",
@@ -382,12 +382,12 @@
  {
   "scene": "pagecmp",
   "tone": "normal",
-  "text": "Pages remember. Loops rebuild.",
+  "text": "But when we planted a refusal, the answer followed it less than half the time. So written rules can fade, too.",
   "pause": 1.6,
   "file": "../video3/takes/38_11.wav",
-  "dur": 2.56,
+  "dur": 8.16,
   "err": 0.0,
-  "heard": "Pages remember, loops rebuild."
+  "heard": "But when we planted a refusal, the answer followed it less than half the time. So written rules can fade, too."
  },
  {
   "scene": "attack",
