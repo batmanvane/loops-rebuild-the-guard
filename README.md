@@ -6,7 +6,7 @@
 
 **Film (5 min 37 s):** [720p, 28 MB](https://github.com/batmanvane/loops-rebuild-the-guard/releases/download/film/loops-rebuild-the-guard-phone.mp4) · [1080p, 130 MB](https://github.com/batmanvane/loops-rebuild-the-guard/releases/download/film/loops-rebuild-the-guard.mp4) · [subtitles](loops-rebuild-the-guard.srt)
 
-**Paper (7 pages):** [loops-rebuild-the-guard.pdf](loops-rebuild-the-guard.pdf). Working paper, not peer reviewed.
+**Paper (7 pages):** [loops-rebuild-the-guard.pdf](loops-rebuild-the-guard.pdf). Working paper, not peer reviewed. Submitted to HAL on 27 December 2026 as [hal-05923432](https://hal.science/hal-05923432); the link works once HAL has checked the entry.
 
 ## The question
 
