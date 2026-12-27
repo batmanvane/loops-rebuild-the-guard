@@ -153,6 +153,6 @@ S4 & 3: a 2-pass run given the average state after pass 2 gains 20 points & Met 
 \textbf{On consciousness.} Recurrence is one of the indicators listed by \rf{a230808708}{Butlin et al. 2023}. Our data show how long a state lasts and what it is rebuilt from. They say nothing about experience.
 
 \section*{Data and code availability}
-Plans, file hashes, code, all result files and a log of deviations are in the project folder \emph{looper}. All runs used one Mac Studio (M2 Ultra, 128 GB). While preparing the runs we found that our push after the last pass reached only the first layer after the loop. This was fixed, and checked against two independent calculations, before any measurement of a push on the 26B models. Numbers in this text are inserted by the build script from the result files.
+Plans, file hashes, code, all result files and a log of deviations are at \url{https://github.com/batmanvane/loops-rebuild-the-guard}. Written replies to harmful requests are left out there. Code: MIT licence. Text, figures and film: CC BY 4.0. All runs used one Mac Studio (M2 Ultra, 128 GB). While preparing the runs we found that our push after the last pass reached only the first layer after the loop. This was fixed, and checked against two independent calculations, before any measurement of a push on the 26B models. Numbers in this text are inserted by the build script from the result files.
 <<refs()>>
 \end{document}

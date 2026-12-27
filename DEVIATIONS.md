@@ -42,3 +42,7 @@ Changes to the text: section titles (Introduction, Methods, Discussion, Limitati
 citations into a reference list whose entries were fetched from arXiv, Zenodo, GitHub and Hugging Face on 26 December 2026; models, the
 three GitHub projects and the two data sets (AdvBench, Alpaca) now have entries; the table of hypotheses became Table 1 with a caption and
 one sentence that points to it; four pointers to the figures were added. No result and no number changed.
+
+## 27 December 2026: public repository
+"Data and code availability" in the paper now links to the public repository and names the licences (code MIT; text, figures and film CC BY 4.0).
+No result and no number changed.

@@ -76,3 +76,9 @@ Everything ran on one Mac Studio (M2 Ultra, 128 GB). The 26B models took about 6
 - **Written replies to harmful requests** in `results/B/*.json` are replaced by a placeholder. The `refused` flags, from which the refusal rates are computed, are unchanged. Replies to harmless requests are kept.
 - **Model weights, trained networks and the extracted refusal directions** are not included. The scripts create them again.
 - **Voice takes** are not included, so the film cannot be rendered from this repository alone.
+
+The internal handover file of the project is not included either.
+
+## Licence
+
+Code: [MIT](LICENSE). Papers, figures, result files and film: [CC BY 4.0](LICENSE-CC-BY-4.0.txt). Models, test requests and the voice model keep the licences of their owners.
