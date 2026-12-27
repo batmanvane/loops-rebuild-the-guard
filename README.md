@@ -8,6 +8,8 @@
 
 **Paper (7 pages):** [loops-rebuild-the-guard.pdf](loops-rebuild-the-guard.pdf). Working paper, not peer reviewed. Submitted to HAL on 27 December 2026 as [hal-05923432](https://hal.science/hal-05923432); the link works once HAL has checked the entry.
 
+**Archive with DOI (code, data and film):** [10.5281/zenodo.25699567](https://doi.org/10.5281/zenodo.25699567). This DOI always leads to the newest version; version 1.0.0 is [10.5281/zenodo.25699568](https://doi.org/10.5281/zenodo.25699568).
+
 ## The question
 
 A looped transformer runs the same layers several times over one hidden state. If a guardrail is pushed into that state, how long does it last?
