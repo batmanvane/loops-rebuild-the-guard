@@ -71,3 +71,6 @@ Film: title, the rule card with two spoken lines, one line on written notes, and
 
 ## 27 December 2026, evening: labels and author line
 The internal study numbers were taken out of the header, headings and table of the paper, because readers do not know them. The folder names stay and are explained under "Data and code availability". The line "Reviewed and revised by Robert Flassig" was added at his request. No result and no number changed.
+
+## 27 December 2026, late evening: credit wording
+At the request of Robert Flassig the paper, README and film now say first that the research idea and direction are his and that all results come from numerical experiments, and then list what Claude was used for as a tool. The university is given by its English name.
