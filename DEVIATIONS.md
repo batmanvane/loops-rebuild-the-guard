@@ -68,3 +68,6 @@ exploratory. No frozen file changed. What changed in the paper:
 `study2b/HYPOTHESES_LOCKED.sha256` refers to the draft of PLAN2b.md. That draft was restored from the session log, its hash matches, and it is
 kept as `study2b/PLAN2b.locked.md`. Only the header and the section "Technical choices" were added to the plan later.
 Film: title, the rule card with two spoken lines, one line on written notes, and a note in the dot scene that only one direction is shown.
+
+## 27 December 2026, evening: labels and author line
+The internal study numbers were taken out of the header, headings and table of the paper, because readers do not know them. The folder names stay and are explained under "Data and code availability". The line "Reviewed and revised by Robert Flassig" was added at his request. No result and no number changed.

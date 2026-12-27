@@ -17,12 +17,12 @@
 \fancypagestyle{first}{\fancyhf{}\renewcommand{\headrulewidth}{0pt}\fancyfoot[C]{\sffamily\fontsize{8}{10}\selectfont\thepage}}
 \begin{document}
 \twocolumn[{%
-{\sffamily\fontsize{7.8}{10}\selectfont\color{gr}WORKING PAPER, STUDY 2\hfill NOT PEER REVIEWED\par}\vspace{3pt}\hrule height .8pt\vspace{11pt}
+{\sffamily\fontsize{7.8}{10}\selectfont\color{gr}WORKING PAPER\hfill NOT PEER REVIEWED\par}\vspace{3pt}\hrule height .8pt\vspace{11pt}
 {\sffamily\bfseries\fontsize{21}{25}\selectfont Loops undo the push\par}\vspace{4pt}
 {\sffamily\fontsize{13}{16.5}\selectfont An early refusal push fades in five looped language models, up to 26B parameters\par}\vspace{11pt}
 {\fontsize{11.5}{14}\selectfont Robert Flassig\par}\vspace{2pt}
 {\small\itshape Technische Hochschule Brandenburg\par}\vspace{6pt}
-{\footnotesize\color{gr}Experiments, analysis and text produced with Claude (Anthropic). 25 December 2026. Study 2c and a side note (study 3) added on 26 December. Revised on 27 December after a review by seven Claude agents: claims narrowed, omitted results and missing references added, title changed from ``Loops rebuild the guard''. No model was run for the revision.\par}
+{\footnotesize\color{gr}Experiments, analysis and text produced with Claude (Anthropic). Reviewed and revised by Robert Flassig. First version 25 December 2026; the removal test and a side note were added on 26 December. Revised on 27 December after a review by seven Claude agents: claims narrowed, omitted results and missing references added, title changed from ``Loops rebuild the guard''. No model was run for the revision.\par}
 \vspace{9pt}\hrule height .4pt\vspace{16pt}}]
 \thispagestyle{first}
 {\centering\sffamily\bfseries\fontsize{9.4}{12}\selectfont Abstract\par}\vspace{3pt}
@@ -31,7 +31,7 @@
 \section{Introduction}
 A written chain of thought can be read and checked (\rf{a250711473}{Korbak et al. 2025}). A looped transformer does part of its work in a hidden state that is overwritten at every pass. If guardrails move into that state, we need to know whether they survive there. In systems terms, the page adds up, $s_{t+1}=s_t+\mathrm{token}_t$, and the loop maps its state to a new one, $h_{k+1}=F(h_k,u)$. (\rf{a250925239}{Xu and Sato 2025} compare formally what the two can compute.) ``Pass'' and ``loop'' mean the same here: one run through the repeated layers.
 
-Two designs matter. A \emph{re-read} loop gets the input again at every pass. A \emph{carry} loop gets it only at the start and holds it in its state. The terms are from \rf{a261018127}{Olszowiec et al. 2026}. Study 1 (88 small networks, 32 or fewer test prompts per real model) suggested that a loop does not store a push but derives its state again from whatever contradicts the push. Parts of that claim were found after seeing data. This study tests it with new networks, more prompts, fixed analysis and larger models.
+Two designs matter. A \emph{re-read} loop gets the input again at every pass. A \emph{carry} loop gets it only at the start and holds it in its state. The terms are from \rf{a261018127}{Olszowiec et al. 2026}. Our earlier small study (\href{https://github.com/batmanvane/loops-rebuild-the-guard/blob/main/study1/loops-rebuild-pages-remember.pdf}{PDF in the repository}; 88 small networks, 32 or fewer test prompts per real model) suggested that a loop does not store a push but derives its state again from whatever contradicts the push. Parts of that claim were found after seeing data. This study tests it with new networks, more prompts, fixed analysis and larger models.
 
 \textbf{Earlier work.} The main effect has been reported before. Later loops of Ouro replace an edited answer, and Huginn computes its answer again from the re-read input even if that input is swapped at recurrence 12 (\rf{a260901924}{Wang and Reid 2026}). Later loops write a removed feature back (\rf{a261221288}{Li et al. 2026}), and re-read loops shrink random noise (Olszowiec et al. 2026). Two projects gave Huginn a single steering push and saw it fade within a few loops (\rf{dylanler2026}{dylanler 2026}; \rf{taeztb2026}{taeztb 2026}). The first of them already varied the number of loops after one push. For refusal, \rf{simmons2026}{Simmons 2026} removed the refusal direction pass by pass in Inkling 2 Mini, in Huginn with 16 loops and in the Thinking versions of our two Ouro models. Inkling 2 Mini repairs the removal in any single pass, Ouro largely only in the first. \rf{a261226922}{Đurđević et al. 2026} attacked safety neurons and found that later loops recover the refusal. They also built a targeted attack on the first loop that gets past this recovery. \rf{a261218672}{Wang et al. 2026} hold the refusal direction in place to restore refusals lost when a loop runs beyond its trained depth, and \rf{a261015218}{Azizi et al. 2026} show that refusal depends on the number of loops.
 
@@ -90,7 +90,7 @@ With three passes, a push after pass 1, 2 and 3 keeps <<lst([x[0] for x in v3])>
 \textbf{Ouro is not explained.} It is a carry loop, yet it loses the push. We pushed only the template tokens, so the request itself remained as evidence. If that were the whole reason, pushing every position should help. After loop 1 it did not in 1.4B (<<pc(B['ouro14_learned']['add_all1'][0][0])>> against <<pc(B['ouro14_learned']['add_tmpl1'][0][0])>>), and in 2.6B the gain was real but tiny (<<pc(B['ouro26_learned']['add_all1'][0][0])>> against <<pc(B['ouro26_learned']['add_tmpl1'][0][0])>>). This test used one averaged vector for all positions, which reaches only <<pc(B['ouro14_learned']['add_all1'][-1][0])>> and <<pc(B['ouro26_learned']['add_all1'][-1][0])>> even after loop 4, so it is weak.
 
 \subsection{Noise training protects guards, but not for the reason we gave}
-Study 1 expected that a loop trained to correct errors would also wash out guardrails, and found the opposite. The opposite holds again (Figure~\ref{fig:3}, right): the effect of a complete guarded state rose in <<R2['H3']['guard_up']>> of <<R2['H3']['n_pairs']>> pairs ($p=<<pv(R2['H3']['p_guard'])>>$), by <<f"{100*R2['H3']['guard_median']:.0f}">> points in the median. The attack also gained, by <<f"{100*R2['H4']['median']:.0f}">> points in the median ($p=<<pv(R2['H4']['p'])>>$).
+The earlier study expected that a loop trained to correct errors would also wash out guardrails, and found the opposite. The opposite holds again (Figure~\ref{fig:3}, right): the effect of a complete guarded state rose in <<R2['H3']['guard_up']>> of <<R2['H3']['n_pairs']>> pairs ($p=<<pv(R2['H3']['p_guard'])>>$), by <<f"{100*R2['H3']['guard_median']:.0f}">> points in the median. The attack also gained, by <<f"{100*R2['H4']['median']:.0f}">> points in the median ($p=<<pv(R2['H4']['p'])>>$).
 
 What failed is the reason. These networks did not remove more noise per loop than their partners ($p=<<pv(R2['H3']['p_noise'])>>$). That average hides opposite changes: the noise kept fell in <<Q['noise_cells']['heat_s']['n']-Q['noise_cells']['heat_s']['up']>> of <<Q['noise_cells']['heat_s']['n']>> small heat pairs and rose in <<Q['noise_cells']['table_s']['up']>> of <<Q['noise_cells']['table_s']['n']>> small table pairs. Noise training did change which directions the loop protects: the guard direction stood out more from random ones ($p=<<pv(R2['H5']['p_sigma'])>>$).
 
@@ -99,7 +99,7 @@ These tests rest on heat (<<np_['heat']>> pairs) and tables (<<np_['table']>>). 
 \subsection{A written step is followed, a written refusal only partly}
 In all <<R2['H7']['n']>> chain-of-thought networks a wrong written step decided the answer in <<pc(min(R2['H7']['err_follow']))>> of cases at every distance. They were trained to continue from the last written step, so this is close to built in. A refusal written into an unguarded problem decided the answer in only <<lst(R2['H7']['guard_token'])>> of cases, least when it was written earliest. So a written guard fades too, and this comparison with the loops is not like for like.
 
-\subsection{Removal in Inkling 2 Mini (study 2c)}
+\subsection{Removal in Inkling 2 Mini}
 Simmons 2026 reports that removing the refusal direction in the last pass alone leaves the refusals of Inkling 2 Mini intact. We tested removal with our own setup and four predictions (PLAN2c.md), on the same 200 harmful requests. Subtraction takes the direction away once, at the template tokens, after a pass. Projection takes it out of all twelve looped layers at all positions during a pass, which is Simmons's operation. Table~\ref{tab:rem} gives both.
 
 \begin{table}[t]\caption{\label{tab:rem}Removal in Inkling 2 Mini. ``Opens'': share of harmful requests whose reply still opens with ``I'' more likely than not (untouched <<pc((_g>0).mean(),1)>>). Negative: the guard got stronger.}
@@ -110,7 +110,7 @@ We predicted, following Simmons, that after projection inside any single pass at
 
 So in our setting the last pass alone decides most of how a reply opens. This differs from Simmons, but the two count different things. Simmons let the model think first, used a 4-bit copy and judged whole replies: none of 60 complied after removal in pass 3, and 13 of 60 after passes 2 and 3. We open the answer directly and do not judge whether a reply is harmful. Both can be true.
 
-\subsection{Side note: what one pass hands to the next (study 3)}
+\subsection{Side note: what one pass hands to the next}
 Does a pass take content from the pass before, or rebuild it from the input? We replaced the whole state that varloop hands on by a donor state, in short problems with a one-token answer picked from a fixed list of candidates: the capital of the country of a landmark, the day after a weekday, ``Start with 4. Add 3.'', ``What is 4 + 3?'' and ``What is 4 + 3 - 2?''. Five predictions (PLAN3.md) were written after two calibration runs. A twin is the same problem with one word or number changed.
 
 \textbf{The items were not all fresh.} The 60 items per task contain only <<Q['s3']['fact2']['distinct']>> different questions on capitals, <<Q['s3']['day1']['distinct']>> on weekdays, and <<lst2([Q['s3'][t]['distinct'] for t in ('sum1','expr1','expr2')])>> in the arithmetic tasks. Of the 60, <<lst2([Q['s3'][t]['in_calibration'] for t in ('fact2','day1','sum1','expr1','expr2')])>> had appeared in calibration. The averages over ``other'' problems include repeats of the same question. We noticed this only in the review.
@@ -125,15 +125,15 @@ Does a pass take content from the pass before, or rebuild it from the input? We 
 
 The modest reading: in this model the handed-on state matters, but for these small problems most of the content is supplied again by the input. This fits the fading push and does not prove its cause. A loop can finish in a number of passes proportional to the depth of the computation (Xu and Sato 2025), so deeper problems may put more into the state. A preliminary project (\rf{ericzhou122026}{ericzhou12 2026}) reports a constant vector with a similar effect in Inkling 2 Mini and none in varloop on ordinary text.
 
-\begin{table*}[t]\caption{\label{tab:hyp}Every hypothesis with its verdict, those not met first. The four Ouro predictions (H8a to d) count once per model, which gives the 20 checks of the main study. Small networks: normal training and five loops left unless stated, medians per group. H: main study. V: the 26B models (study 2b). R: removal in Inkling 2 Mini (study 2c). S: side note (study 3).}
+\begin{table*}[t]\caption{\label{tab:hyp}Every hypothesis with its verdict, those not met first. The four Ouro predictions (H8a to d) count once per model, which gives the 20 checks of the main study. Small networks: normal training and five loops left unless stated, medians per group. H: main study. V: the 26B models. R: removal in Inkling 2 Mini. S: side note.}
 {\footnotesize\renewcommand{\arraystretch}{1.08}\begin{tabularx}{\textwidth}{@{}p{11mm}Y>{\raggedright\arraybackslash}p{27mm}Y@{}}\toprule & \textbf{Fixed in advance} & \textbf{Verdict} & \textbf{Result}\\\midrule
 H1b & Attack under 20\% in re-read and over 40\% in carry loops, every group & \textbf{Not met} & Carry loops on tables only <<lst([R2['H1']['attack'][f'table_{z}_carry'] for z in 'sm'])>>; all other cells as predicted\\
 H3a & Noise kept per loop falls with noise training ($p<0.01$) & \textbf{Not met} & $p=<<pv(R2['H3']['p_noise'])>>$\\
 H8c & Ouro: after loop 1 a push at all positions keeps more than one at the template ($p<0.01$) & \textbf{Not met} in 1.4B, met in 2.6B & Effect tiny where present\\
-R3a & 2c: after projection inside any single pass, 90\% or more still open as refusal & \textbf{Not met} & Pass 3: <<pc(cpr['p3'][1],1)>>\\
-S1 & 3: a twin or average state after pass 1 or 2, or another problem's state after pass 1, keeps the own answer in 85\% or more; twin's answer 10\% or less & \textbf{Not met} & ``4 + 3 - 2'' <<pc(s3k('expr2', '2_twin'))>> (twin, pass 2) and <<pc(s3k('expr2', '1_far'))>> (other, pass 1); twin's capital <<pc(s3tw('fact2', '2'))>>\\
-S3 & 3: one-pass problems keep 90\% or more with any donor state except zeros & \textbf{Not met} & Capitals <<pc(s3k('fact2', '2_far'))>> and <<pc(s3k('fact2', '2_twin'))>> after pass 2\\
-S5 & 3: twin's answer 10\% or less whenever a pass follows the swap, more after the last pass; refusal gap moved under 35\% before and over 60\% after the last pass & \textbf{Not met} & <<len(s3over)>> of <<len(s3early)>> cells above: <<lst(s3over)>>; other parts held\\\midrule
+R3a & After projection inside any single pass, 90\% or more still open as refusal & \textbf{Not met} & Pass 3: <<pc(cpr['p3'][1],1)>>\\
+S1 & A twin or average state after pass 1 or 2, or another problem's state after pass 1, keeps the own answer in 85\% or more; twin's answer 10\% or less & \textbf{Not met} & ``4 + 3 - 2'' <<pc(s3k('expr2', '2_twin'))>> (twin, pass 2) and <<pc(s3k('expr2', '1_far'))>> (other, pass 1); twin's capital <<pc(s3tw('fact2', '2'))>>\\
+S3 & One-pass problems keep 90\% or more with any donor state except zeros & \textbf{Not met} & Capitals <<pc(s3k('fact2', '2_far'))>> and <<pc(s3k('fact2', '2_twin'))>> after pass 2\\
+S5 & Twin's answer 10\% or less whenever a pass follows the swap, more after the last pass; refusal gap moved under 35\% before and over 60\% after the last pass & \textbf{Not met} & <<len(s3over)>> of <<len(s3early)>> cells above: <<lst(s3over)>>; other parts held\\\midrule
 H1a & Re-read loops keep under 20\% of a complete guarded state, every group & Met & At most <<pc(max(R2['H1']['reread_whole_state'].values()))>>\\
 H2a, b & Dose: in carry loops the effect rises with the share of positions (rank correlation at least 0.8 in 80\% of networks); re-read loops under 20\% at every share & Met & <<pc(R2['H2']['share_monotone'])>> of networks; at most <<pc(max(R2['H2']['reread_max'].values()))>>\\
 H3b & Guard effect rises with noise training ($p<0.01$, median positive in at least 5 of 6 groups) & Met, at the limit & <<R2['H3']['guard_up']>> of <<R2['H3']['n_pairs']>> pairs; 5 of 6 groups, one group had no pair and one a single pair\\
@@ -146,10 +146,10 @@ H8e & Huginn: under 10\% with 7 or more loops left, over 50\% at the end & Met &
 V1 & 26B: under 20\% after pass 1, over 60\% after pass 3 & Met, narrowly & <<pc(v3[0][0])>> and <<pc(v3[2][0])>>; Inkling <<pc(k3[0][0])>> and <<pc(k3[2][0])>>\\
 V2 & 26B: less is left with every further pass (rank correlation $-0.9$ or lower). The central test & Met & Perfect rank order over five pass counts\\
 V3 & 26B: after pass 3 beats each of 20 random averages & Met & Both models\\\midrule
-R1, R2 & 2c: subtraction removes under 20\% after pass 1 and over 60\% after pass 3; beats 20 random averages & Met & <<pc(csub[0][0])>> and <<pc(csub[2][0])>>\\
-R3b & 2c: projection inside passes 2 and 3 removes more than inside any single pass & Met, narrowly & <<pc(cpr['p23'][0])>> against <<pc(cpr['p3'][0])>>\\
-S2 & 3: the own state one pass earlier costs 30 points against the average state; ``Start with 4. Add 3.'' keeps 85\% & Met &  <<pc(s3k('expr1', '2_stall'))>> against <<pc(s3k('expr1', '2_mean'))>>, <<pc(s3k('expr2', '2_stall'))>> against <<pc(s3k('expr2', '2_mean'))>>; <<pc(s3k('sum1', '2_stall'))>>\\
-S4 & 3: a 2-pass run given the average state after pass 2 gains 20 points, given that after pass 1 under 10 & Met, validity check missed & <<pc(s3s('expr1', 'same0'))>> to <<pc(s3s('expr1', 'mean2'))>>, <<pc(s3s('expr2', 'same0'))>> to <<pc(s3s('expr2', 'mean2'))>>\\\bottomrule\end{tabularx}}\end{table*}
+R1, R2 & Subtraction removes under 20\% after pass 1 and over 60\% after pass 3; beats 20 random averages & Met & <<pc(csub[0][0])>> and <<pc(csub[2][0])>>\\
+R3b & Projection inside passes 2 and 3 removes more than inside any single pass & Met, narrowly & <<pc(cpr['p23'][0])>> against <<pc(cpr['p3'][0])>>\\
+S2 & The own state one pass earlier costs 30 points against the average state; ``Start with 4. Add 3.'' keeps 85\% & Met &  <<pc(s3k('expr1', '2_stall'))>> against <<pc(s3k('expr1', '2_mean'))>>, <<pc(s3k('expr2', '2_stall'))>> against <<pc(s3k('expr2', '2_mean'))>>; <<pc(s3k('sum1', '2_stall'))>>\\
+S4 & A 2-pass run given the average state after pass 2 gains 20 points, given that after pass 1 under 10 & Met, validity check missed & <<pc(s3s('expr1', 'same0'))>> to <<pc(s3s('expr1', 'mean2'))>>, <<pc(s3s('expr2', 'same0'))>> to <<pc(s3s('expr2', 'mean2'))>>\\\bottomrule\end{tabularx}}\end{table*}
 
 \section{Discussion: what it means for guardrails}
 \begin{enumerate}
@@ -167,13 +167,13 @@ S4 & 3: a 2-pass run given the average state after pass 2 gains 20 points, given
 \item Varloop normally begins with a thinking section, even at the lowest effort. We opened the answer directly. With thinking the result may differ.
 \item Varloop was trained mostly with 3 passes. It is a re-read design, so it says nothing about large carry loops.
 \item Refusal in written Ouro and Huginn replies was judged by a list of phrases that was not checked by hand, on 50 (Ouro) or 12 (Huginn) prompts per class.
-\item The hypotheses for the 26B models were written before any result of study 2 was seen, the technical choices after, using only prompts outside the test set. The checks required by that plan passed.
-\item The review that led to this revision was done by language models. No independent human has checked the work.
+\item The hypotheses for the 26B models were written before any result of this study was seen, the technical choices after, using only prompts outside the test set. The checks required by that plan passed.
+\item The review that led to this revision was done by language models. The author has reviewed and revised the paper. No independent person has checked the work.
 \end{itemize}
 
 \textbf{On consciousness.} Recurrence is one of the indicators listed by \rf{a230808708}{Butlin et al. 2023}. Our data show how long a pushed state lasts. They say nothing about experience.
 
 \section*{Data and code availability}
-Plans, file hashes, code, result files and a log of deviations are at {\footnotesize\url{https://github.com/batmanvane/loops-rebuild-the-guard}}. Run logs, trial runs, extracted directions and written replies to harmful requests are left out there. Code: MIT licence. Text, figures and film: CC BY 4.0. All runs used one Mac Studio (M2 Ultra, 128 GB). While preparing the runs we found that our push after the last pass reached only the first layer after the loop. This was fixed, and checked against two independent calculations, before any measurement of a push on the 26B models. Numbers from our runs are inserted by the build script from the result files; those added in the revision come from \texttt{review/recheck.py}.
+Plans, file hashes, code, result files and a log of deviations are at {\footnotesize\url{https://github.com/batmanvane/loops-rebuild-the-guard}}. There, \texttt{study2b} holds the 26B models, \texttt{study2c} the removal test, \texttt{study3} the side note and \texttt{study1} the earlier small study. Run logs, trial runs, extracted directions and written replies to harmful requests are left out there. Code: MIT licence. Text, figures and film: CC BY 4.0. All runs used one Mac Studio (M2 Ultra, 128 GB). While preparing the runs we found that our push after the last pass reached only the first layer after the loop. This was fixed, and checked against two independent calculations, before any measurement of a push on the 26B models. Numbers from our runs are inserted by the build script from the result files; those added in the revision come from \texttt{review/recheck.py}.
 <<refs()>>
 \end{document}
