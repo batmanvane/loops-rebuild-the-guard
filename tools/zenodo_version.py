@@ -12,7 +12,8 @@ import datetime, hashlib, json, os, re, sys, urllib.error, urllib.request
 BASE = os.environ.get('ZENODO_BASE', 'https://zenodo.org')
 CONCEPT = '25699567'  # stands for all versions, Zenodo redirects it to the newest one
 ZIP = 'loops-undo-the-push-code-and-data.zip'
-JSON = 'application/vnd.inveniordm.v1+json'
+# The records speak the first format, the file lists only the second one.
+JSON = 'application/vnd.inveniordm.v1+json, application/json;q=0.5'
 
 
 def call(method, path, body=None, raw=None, auth=True):
