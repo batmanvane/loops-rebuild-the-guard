@@ -39,7 +39,7 @@ Table 2 of the paper lists every hypothesis. The plans were fixed by local file 
 ## Credits: who did what
 
 - **Robert Flassig** (Brandenburg University of Applied Sciences): the research idea and its systems-theory framing, direction of the project, choices along the way, review and revision of the paper.
-- **Results:** all of them come from numerical experiments run on one Mac Studio.
+- **Results:** all of them come from numerical experiments.
 - **Tool used: Claude** (Anthropic, through Claude Code), for study plans and hypotheses, code, experiments, analysis, literature search, text of the paper, an internal review by seven Claude agents, script, pictures and sound of the film, and this repository.
 - **The voice in the film is synthetic:** Caramel-2 by Cloudy. No human narrator.
 - **Models tested:** TML-d24-varloop-research and Inkling 2 Mini (Thinking Machines), Ouro 1.4B and 2.6B (Zhu et al. 2025), Huginn 3.5B (Geiping et al. 2025).
