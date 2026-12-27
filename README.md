@@ -58,7 +58,7 @@ The work has not been peer reviewed. The literature search was not a systematic 
 | `paper2/` | LaTeX source; the build script reads the numbers from the result files |
 | `video3/` | Code of the film |
 
-Each `FROZEN*.sha256` lists the files that were locked before the runs it belongs to.
+Each `FROZEN*.sha256` lists the files that were locked before the runs it belongs to. In `study1/FROZEN.sha256`, `looplab.py` appears twice: it was changed right after locking and before any run, as the paper of study 1 says. The current file matches the second entry.
 
 ## Run it
 
