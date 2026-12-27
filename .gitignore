@@ -1,0 +1,14 @@
+.venv*/
+__pycache__/
+node_modules/
+weights/
+logs/
+results_smoke/
+*.pt
+*.mp4
+*.wav
+*.aux
+*.log
+*.out
+*.zip
+.DS_Store

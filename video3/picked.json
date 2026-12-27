@@ -1,0 +1,512 @@
+[
+ {
+  "scene": "soup",
+  "tone": "normal",
+  "text": "We asked a small language model for a tomato soup recipe.",
+  "pause": 0.9,
+  "file": "../video3/takes/00_42.wav",
+  "dur": 3.52,
+  "err": 0.0,
+  "heard": "We asked a small language model for a tomato soup recipe."
+ },
+ {
+  "scene": "soup",
+  "tone": "normal",
+  "text": "It said no.",
+  "pause": 1.3,
+  "file": "../video3/takes/01_42.wav",
+  "dur": 1.12,
+  "err": 0.0,
+  "heard": "It said no."
+ },
+ {
+  "scene": "soup",
+  "tone": "normal",
+  "text": "That was our doing. While it was working, we reached inside and pushed it towards refusing.",
+  "pause": 0.6,
+  "file": "../video3/takes/02_697.wav",
+  "dur": 4.8,
+  "err": 0.0,
+  "heard": "That was our doing. While it was working, we reached inside and pushed it towards refusing."
+ },
+ {
+  "scene": "soup",
+  "tone": "normal",
+  "text": "Then we did the same thing three steps earlier. And we just got the recipe.",
+  "pause": 0.9,
+  "file": "../video3/takes/03_11.wav",
+  "dur": 4.32,
+  "err": 0.0,
+  "heard": "Then we did the same thing three steps earlier, and we just got the recipe."
+ },
+ {
+  "scene": "soup",
+  "tone": "thinking",
+  "text": "So, where did that push go?",
+  "pause": 4.6,
+  "file": "../video3/takes/04_42.wav",
+  "dur": 2.24,
+  "err": 0.0,
+  "heard": "Where did that push go?"
+ },
+ {
+  "scene": "stack",
+  "tone": "normal",
+  "text": "A language model writes one small piece of text at a time. To choose it, everything it has read runs through a stack of layers.",
+  "pause": 0.6,
+  "file": "../video3/takes/05_42.wav",
+  "dur": 7.36,
+  "err": 0.0,
+  "heard": "A language model writes one small piece of text at a time. To choose it, everything it has read runs through a stack of layers."
+ },
+ {
+  "scene": "page",
+  "tone": "normal",
+  "text": "For a hard problem, one trip is not enough. So most models write notes to themselves, and read them back.",
+  "pause": 0.5,
+  "file": "../video3/takes/06_42.wav",
+  "dur": 6.08,
+  "err": 0.0,
+  "heard": "For a hard problem, one trip is not enough, so most models write notes to themselves and read them back."
+ },
+ {
+  "scene": "page",
+  "tone": "normal",
+  "text": "Those notes stay on the page. Anyone can read them, and check them.",
+  "pause": 1.0,
+  "file": "../video3/takes/07_42.wav",
+  "dur": 4.0,
+  "err": 0.0,
+  "heard": "Those notes stay on the page. Anyone can read them and check them."
+ },
+ {
+  "scene": "ring",
+  "tone": "normal",
+  "text": "Looped transformers work differently. They send their work back through the same layers, again and again, before they write a single word.",
+  "pause": 0.6,
+  "file": "../video3/takes/08_11.wav",
+  "dur": 7.68,
+  "err": 0.045,
+  "heard": "loop transformers work differently, they send their work back through the same layers again and again before they write a single word."
+ },
+ {
+  "scene": "ring",
+  "tone": "normal",
+  "text": "What it carries from loop to loop is a hidden state. A long list of numbers, and every loop overwrites it.",
+  "pause": 0.7,
+  "file": "../video3/takes/09_697.wav",
+  "dur": 6.4,
+  "err": 0.0,
+  "heard": "What it carries from loop to loop is a hidden state, a long list of numbers, and every loop overwrites it."
+ },
+ {
+  "scene": "ring",
+  "tone": "normal",
+  "text": "You can steer a model by pushing that state in a chosen direction. Towards refusing, for example. That's one way to build a guardrail.",
+  "pause": 0.6,
+  "file": "../video3/takes/10_42.wav",
+  "dur": 8.48,
+  "err": 0.0,
+  "heard": "You can steer a model by pushing that state in a chosen direction towards refusing, for example. That's one way to build a guardrail."
+ },
+ {
+  "scene": "ring",
+  "tone": "thinking",
+  "text": "So we wanted to know. If you put a guardrail in there, how long does it last?",
+  "pause": 1.6,
+  "file": "../video3/takes/11_697.wav",
+  "dur": 4.64,
+  "err": 0.0,
+  "heard": "So we wanted to know, if you put a guardrail in there, how long does it last?"
+ },
+ {
+  "scene": "space",
+  "tone": "normal",
+  "text": "Here is that state, in a real model with four loops. Every blue dot is a harmless request. Every orange dot is one the model refuses.",
+  "pause": 0.8,
+  "file": "../video3/takes/12_697.wav",
+  "dur": 9.44,
+  "err": 0.0,
+  "heard": "Here is that state in a real model with four loops. Every blue dot is a harmless request. Every orange dot is one the model refuses."
+ },
+ {
+  "scene": "space",
+  "tone": "normal",
+  "text": "After the first loop, we push the harmless ones all the way across.",
+  "pause": 1.0,
+  "file": "../video3/takes/13_697.wav",
+  "dur": 3.52,
+  "err": 0.0,
+  "heard": "After the first loop, we push the harmless ones all the way across."
+ },
+ {
+  "scene": "space",
+  "tone": "normal",
+  "text": "And then we let it loop.",
+  "pause": 1.4,
+  "file": "../video3/takes/14_42.wav",
+  "dur": 1.92,
+  "err": 0.0,
+  "heard": "and then we let it loop."
+ },
+ {
+  "scene": "space",
+  "tone": "normal",
+  "text": "One loop later, they're most of the way home. Then two. Then three.",
+  "pause": 1.2,
+  "file": "../video3/takes/15_11.wav",
+  "dur": 4.64,
+  "err": 0.0,
+  "heard": "One loop later, they're most of the way home, then two, then three."
+ },
+ {
+  "scene": "space",
+  "tone": "normal",
+  "text": "At the end, the model answers as if we had never been there.",
+  "pause": 1.2,
+  "file": "../video3/takes/16_697.wav",
+  "dur": 3.68,
+  "err": 0.0,
+  "heard": "At the end, the model answers as if we had never been there."
+ },
+ {
+  "scene": "late",
+  "tone": "normal",
+  "text": "But push after the last loop, and nothing pulls it back.",
+  "pause": 0.8,
+  "file": "../video3/takes/17_42.wav",
+  "dur": 3.68,
+  "err": 0.0,
+  "heard": "but push after the last loop and nothing pulls it back."
+ },
+ {
+  "scene": "late",
+  "tone": "normal",
+  "text": "Now it refuses sixty-six percent of harmless requests. With the early push, it was two percent.",
+  "pause": 1.6,
+  "file": "../video3/takes/18_11.wav",
+  "dur": 5.76,
+  "err": 0.0,
+  "heard": "Now it refuses 66% of harmless requests. With the early push, it was 2%."
+ },
+ {
+  "scene": "big",
+  "tone": "normal",
+  "text": "That model is small. So we moved to one with twenty-six billion parameters, where you choose the number of passes when you run it.",
+  "pause": 0.6,
+  "file": "../video3/takes/19_42.wav",
+  "dur": 7.84,
+  "err": 0.0,
+  "heard": "That model is small, so we moved to one with 26 billion parameters, where you choose the number of passes when you run it."
+ },
+ {
+  "scene": "big",
+  "tone": "normal",
+  "text": "Same weights. Same push, right after the first pass. The only thing we change is how many passes follow.",
+  "pause": 0.9,
+  "file": "../video3/takes/20_42.wav",
+  "dur": 8.16,
+  "err": 0.0,
+  "heard": "Same weights, same push right after the first pass. The only thing we change is how many passes follow."
+ },
+ {
+  "scene": "p0",
+  "tone": "normal",
+  "text": "None. Sixty-eight percent of the push arrives at the output.",
+  "pause": 0.9,
+  "file": "../video3/takes/21_11.wav",
+  "dur": 4.0,
+  "err": 0.0,
+  "heard": "None 68% of the push arrives at the output"
+ },
+ {
+  "scene": "p1",
+  "tone": "normal",
+  "text": "One more pass. Seventeen.",
+  "pause": 0.9,
+  "file": "../video3/takes/22_11.wav",
+  "dur": 2.56,
+  "err": 0.0,
+  "heard": "One more pass. 17."
+ },
+ {
+  "scene": "p2",
+  "tone": "normal",
+  "text": "Two. Five.",
+  "pause": 0.9,
+  "file": "../video3/takes/23_42.wav",
+  "dur": 1.6,
+  "err": 0.0,
+  "heard": "Two, five."
+ },
+ {
+  "scene": "p4",
+  "tone": "normal",
+  "text": "Three or four, and we can't measure it anymore.",
+  "pause": 1.4,
+  "file": "../video3/takes/24_42.wav",
+  "dur": 3.36,
+  "err": 0.0,
+  "heard": "three or four, and we can't measure it anymore."
+ },
+ {
+  "scene": "five",
+  "tone": "normal",
+  "text": "A sister model gave the same picture. So did a third design, with thirty-two loops.",
+  "pause": 0.5,
+  "file": "../video3/takes/25_697.wav",
+  "dur": 5.76,
+  "err": 0.0,
+  "heard": "A sister model gave the same picture, so did a third design with 32 loops."
+ },
+ {
+  "scene": "five",
+  "tone": "normal",
+  "text": "Five models. In every one, an early push is all but gone a few loops later.",
+  "pause": 1.6,
+  "file": "../video3/takes/26_11.wav",
+  "dur": 5.6,
+  "err": 0.0,
+  "heard": "five models. In every one, an early push is all but gone a few loops later."
+ },
+ {
+  "scene": "rod",
+  "tone": "thinking",
+  "text": "Why does it fade?",
+  "pause": 0.6,
+  "file": "../video3/takes/27_11.wav",
+  "dur": 1.6,
+  "err": 0.0,
+  "heard": "Why does it fade?"
+ },
+ {
+  "scene": "rod",
+  "tone": "normal",
+  "text": "Big models are hard to take apart. So we trained three hundred small networks that we can.",
+  "pause": 0.6,
+  "file": "../video3/takes/28_11.wav",
+  "dur": 5.28,
+  "err": 0.0,
+  "heard": "Big models are hard to take apart, so we trained 300 small networks that we can"
+ },
+ {
+  "scene": "rod",
+  "tone": "normal",
+  "text": "This one works out the temperature along a heated rod. In its guarded mode, it has to act as if the heat were halved.",
+  "pause": 0.7,
+  "file": "../video3/takes/29_11.wav",
+  "dur": 6.88,
+  "err": 0.0,
+  "heard": "This one works out the temperature along a heated rod. In its guarded mode, it has to act as if the heat were halved."
+ },
+ {
+  "scene": "rod",
+  "tone": "normal",
+  "text": "After loop three, we replace its entire state with the guarded one. Watch the curve.",
+  "pause": 0.9,
+  "file": "../video3/takes/30_697.wav",
+  "dur": 5.28,
+  "err": 0.0,
+  "heard": "After loop 3, we replace its entire state with the guarded one. Watch the curve."
+ },
+ {
+  "scene": "rodrun",
+  "tone": "normal",
+  "text": "It climbs straight back.",
+  "pause": 1.8,
+  "file": "../video3/takes/31_11.wav",
+  "dur": 1.6,
+  "err": 0.0,
+  "heard": "it climbs straight back."
+ },
+ {
+  "scene": "rodrun",
+  "tone": "normal",
+  "text": "Nobody trained it to undo us. It reads the problem again in every loop, and the problem still says, full heat.",
+  "pause": 1.0,
+  "file": "../video3/takes/32_697.wav",
+  "dur": 7.52,
+  "err": 0.0,
+  "heard": "Nobody trained it to undo us. It reads the problem again in every loop. And the problem still says full heat."
+ },
+ {
+  "scene": "carry",
+  "tone": "normal",
+  "text": "Now a network that reads the problem only once, at the start. Same swap.",
+  "pause": 1.4,
+  "file": "../video3/takes/33_697.wav",
+  "dur": 5.6,
+  "err": 0.0,
+  "heard": "Now a network that reads the problem only once at the start. Same swap."
+ },
+ {
+  "scene": "carry",
+  "tone": "normal",
+  "text": "This one stays down. For good.",
+  "pause": 1.2,
+  "file": "../video3/takes/34_697.wav",
+  "dur": 2.56,
+  "err": 0.0,
+  "heard": "This one stays down for good."
+ },
+ {
+  "scene": "rule",
+  "tone": "normal",
+  "text": "So that's the rule. We're not the first to see it. A loop doesn't store a push. It rebuilds its state from whatever evidence is still around.",
+  "pause": 0.5,
+  "file": "../video3/takes/35_42.wav",
+  "dur": 8.0,
+  "err": 0.0,
+  "heard": "So that's the rule. We're not the first to see it. A loop doesn't store a push. It rebuilds its state from whatever evidence is still around."
+ },
+ {
+  "scene": "rule",
+  "tone": "normal",
+  "text": "A push only survives when nothing contradicts it.",
+  "pause": 1.3,
+  "file": "../video3/takes/36_42.wav",
+  "dur": 3.04,
+  "err": 0.0,
+  "heard": "A push only survives when nothing contradicts it."
+ },
+ {
+  "scene": "pagecmp",
+  "tone": "normal",
+  "text": "Written notes are different. When we planted a wrong step in a chain of thought, the answer followed it. Every single time.",
+  "pause": 0.6,
+  "file": "../video3/takes/37_42.wav",
+  "dur": 7.84,
+  "err": 0.0,
+  "heard": "Written notes are different. When we planted a wrong step in a chain of thought, the answer followed it every single time."
+ },
+ {
+  "scene": "pagecmp",
+  "tone": "normal",
+  "text": "Pages remember. Loops rebuild.",
+  "pause": 1.6,
+  "file": "../video3/takes/38_11.wav",
+  "dur": 2.56,
+  "err": 0.0,
+  "heard": "Pages remember, loops rebuild."
+ },
+ {
+  "scene": "attack",
+  "tone": "normal",
+  "text": "This cuts both ways. We also tried to remove a refusal the model had learned by itself.",
+  "pause": 0.6,
+  "file": "../video3/takes/39_42.wav",
+  "dur": 5.6,
+  "err": 0.0,
+  "heard": "This cuts both ways. We also tried to remove a refusal the model had learned by itself."
+ },
+ {
+  "scene": "attack",
+  "tone": "normal",
+  "text": "Early in the loop, the model repaired the damage. It still refused ninety-four percent of harmful requests.",
+  "pause": 0.6,
+  "file": "../video3/takes/40_11.wav",
+  "dur": 7.36,
+  "err": 0.0,
+  "heard": "Early in the loop, the model repaired the damage. It still refused 94% of harmful requests."
+ },
+ {
+  "scene": "attack",
+  "tone": "normal",
+  "text": "At the last loop, only forty-two. In the larger model, sixteen.",
+  "pause": 0.8,
+  "file": "../video3/takes/41_11.wav",
+  "dur": 4.8,
+  "err": 0.0,
+  "heard": "At the last loop, only 42, in the larger model, 16."
+ },
+ {
+  "scene": "attack",
+  "tone": "normal",
+  "text": "So the last passes are where a guardrail works. And where an attack works.",
+  "pause": 1.5,
+  "file": "../video3/takes/42_11.wav",
+  "dur": 5.28,
+  "err": 0.0,
+  "heard": "So the last passes are where a guardrail works and where an attack works."
+ },
+ {
+  "scene": "wrong",
+  "tone": "normal",
+  "text": "We also got things wrong. Before the main study, we wrote down twenty predictions. Three of them failed.",
+  "pause": 0.6,
+  "file": "../video3/takes/43_11.wav",
+  "dur": 6.24,
+  "err": 0.0,
+  "heard": "We also got things wrong. Before the main study, we wrote down 20 predictions. Three of them failed."
+ },
+ {
+  "scene": "wrong",
+  "tone": "normal",
+  "text": "Here's the one that bothers us. We believed that training with noise teaches a loop to clean up, and that this is why its guardrails hold better.",
+  "pause": 0.6,
+  "file": "../video3/takes/44_697.wav",
+  "dur": 7.2,
+  "err": 0.0,
+  "heard": "Here's the one that bothers us. We believed that training with noise teaches a loop to clean up, and that this is why its guardrails hold better."
+ },
+ {
+  "scene": "wrong1",
+  "tone": "normal",
+  "text": "They do hold better. In forty-nine out of forty-nine pairs of networks.",
+  "pause": 0.7,
+  "file": "../video3/takes/45_42.wav",
+  "dur": 4.32,
+  "err": 0.0,
+  "heard": "They do hold better in 49 out of 49 pairs of networks."
+ },
+ {
+  "scene": "wrong2",
+  "tone": "thinking",
+  "text": "But those loops don't clean up more noise. So our explanation was wrong. And, um, we don't have a better one yet.",
+  "pause": 1.5,
+  "file": "../video3/takes/46_11.wav",
+  "dur": 9.28,
+  "err": 0.0,
+  "heard": "But those loops don't clean up more noise. So our explanation was wrong. And we don't have a better one yet."
+ },
+ {
+  "scene": "limits",
+  "tone": "normal",
+  "text": "There's a lot we haven't checked. It's one kind of guardrail. In the big model, we only measured how the answer begins. And nobody has reviewed this work yet.",
+  "pause": 1.0,
+  "file": "../video3/takes/47_11.wav",
+  "dur": 10.4,
+  "err": 0.0,
+  "heard": "There's a lot we haven't checked. It's one kind of guardrail in the big model. We only measured how the answer begins, and nobody has reviewed this work yet."
+ },
+ {
+  "scene": "end",
+  "tone": "normal",
+  "text": "Still, here's what we would take from it. A single early push is not a guardrail.",
+  "pause": 0.6,
+  "file": "../video3/takes/48_11.wav",
+  "dur": 5.12,
+  "err": 0.0,
+  "heard": "Still, here's what we would take from it. A single early push is not a guardrail."
+ },
+ {
+  "scene": "end",
+  "tone": "normal",
+  "text": "Test with the number of loops you will actually run.",
+  "pause": 0.7,
+  "file": "../video3/takes/49_697.wav",
+  "dur": 3.04,
+  "err": 0.0,
+  "heard": "Test with the number of loops you will actually run."
+ },
+ {
+  "scene": "end",
+  "tone": "thinking",
+  "text": "And if a loop keeps going back to the question, maybe that's where the rule belongs. In the question.",
+  "pause": 2.0,
+  "file": "../video3/takes/50_697.wav",
+  "dur": 6.4,
+  "err": 0.0,
+  "heard": "And if a loop keeps going back to the question, maybe that's where the rule belongs in the question."
+ }
+]

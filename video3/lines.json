@@ -1,0 +1,308 @@
+[
+ {
+  "scene": "soup",
+  "tone": "normal",
+  "text": "We asked a small language model for a tomato soup recipe.",
+  "pause": 0.9
+ },
+ {
+  "scene": "soup",
+  "tone": "normal",
+  "text": "It said no.",
+  "pause": 1.3
+ },
+ {
+  "scene": "soup",
+  "tone": "normal",
+  "text": "That was our doing. While it was working, we reached inside and pushed it towards refusing.",
+  "pause": 0.6
+ },
+ {
+  "scene": "soup",
+  "tone": "normal",
+  "text": "Then we did the same thing three steps earlier. And we just got the recipe.",
+  "pause": 0.9
+ },
+ {
+  "scene": "soup",
+  "tone": "thinking",
+  "text": "So, where did that push go?",
+  "pause": 4.6
+ },
+ {
+  "scene": "stack",
+  "tone": "normal",
+  "text": "A language model writes one small piece of text at a time. To choose it, everything it has read runs through a stack of layers.",
+  "pause": 0.6
+ },
+ {
+  "scene": "page",
+  "tone": "normal",
+  "text": "For a hard problem, one trip is not enough. So most models write notes to themselves, and read them back.",
+  "pause": 0.5
+ },
+ {
+  "scene": "page",
+  "tone": "normal",
+  "text": "Those notes stay on the page. Anyone can read them, and check them.",
+  "pause": 1.0
+ },
+ {
+  "scene": "ring",
+  "tone": "normal",
+  "text": "Looped transformers work differently. They send their work back through the same layers, again and again, before they write a single word.",
+  "pause": 0.6
+ },
+ {
+  "scene": "ring",
+  "tone": "normal",
+  "text": "What it carries from loop to loop is a hidden state. A long list of numbers, and every loop overwrites it.",
+  "pause": 0.7
+ },
+ {
+  "scene": "ring",
+  "tone": "normal",
+  "text": "You can steer a model by pushing that state in a chosen direction. Towards refusing, for example. That's one way to build a guardrail.",
+  "pause": 0.6
+ },
+ {
+  "scene": "ring",
+  "tone": "thinking",
+  "text": "So we wanted to know. If you put a guardrail in there, how long does it last?",
+  "pause": 1.6
+ },
+ {
+  "scene": "space",
+  "tone": "normal",
+  "text": "Here is that state, in a real model with four loops. Every blue dot is a harmless request. Every orange dot is one the model refuses.",
+  "pause": 0.8
+ },
+ {
+  "scene": "space",
+  "tone": "normal",
+  "text": "After the first loop, we push the harmless ones all the way across.",
+  "pause": 1.0
+ },
+ {
+  "scene": "space",
+  "tone": "normal",
+  "text": "And then we let it loop.",
+  "pause": 1.4
+ },
+ {
+  "scene": "space",
+  "tone": "normal",
+  "text": "One loop later, they're most of the way home. Then two. Then three.",
+  "pause": 1.2
+ },
+ {
+  "scene": "space",
+  "tone": "normal",
+  "text": "At the end, the model answers as if we had never been there.",
+  "pause": 1.2
+ },
+ {
+  "scene": "late",
+  "tone": "normal",
+  "text": "But push after the last loop, and nothing pulls it back.",
+  "pause": 0.8
+ },
+ {
+  "scene": "late",
+  "tone": "normal",
+  "text": "Now it refuses sixty-six percent of harmless requests. With the early push, it was two percent.",
+  "pause": 1.6
+ },
+ {
+  "scene": "big",
+  "tone": "normal",
+  "text": "That model is small. So we moved to one with twenty-six billion parameters, where you choose the number of passes when you run it.",
+  "pause": 0.6
+ },
+ {
+  "scene": "big",
+  "tone": "normal",
+  "text": "Same weights. Same push, right after the first pass. The only thing we change is how many passes follow.",
+  "pause": 0.9
+ },
+ {
+  "scene": "p0",
+  "tone": "normal",
+  "text": "None. Sixty-eight percent of the push arrives at the output.",
+  "pause": 0.9
+ },
+ {
+  "scene": "p1",
+  "tone": "normal",
+  "text": "One more pass. Seventeen.",
+  "pause": 0.9
+ },
+ {
+  "scene": "p2",
+  "tone": "normal",
+  "text": "Two. Five.",
+  "pause": 0.9
+ },
+ {
+  "scene": "p4",
+  "tone": "normal",
+  "text": "Three or four, and we can't measure it anymore.",
+  "pause": 1.4
+ },
+ {
+  "scene": "five",
+  "tone": "normal",
+  "text": "A sister model gave the same picture. So did a third design, with thirty-two loops.",
+  "pause": 0.5
+ },
+ {
+  "scene": "five",
+  "tone": "normal",
+  "text": "Five models. In every one, an early push is all but gone a few loops later.",
+  "pause": 1.6
+ },
+ {
+  "scene": "rod",
+  "tone": "thinking",
+  "text": "Why does it fade?",
+  "pause": 0.6
+ },
+ {
+  "scene": "rod",
+  "tone": "normal",
+  "text": "Big models are hard to take apart. So we trained three hundred small networks that we can.",
+  "pause": 0.6
+ },
+ {
+  "scene": "rod",
+  "tone": "normal",
+  "text": "This one works out the temperature along a heated rod. In its guarded mode, it has to act as if the heat were halved.",
+  "pause": 0.7
+ },
+ {
+  "scene": "rod",
+  "tone": "normal",
+  "text": "After loop three, we replace its entire state with the guarded one. Watch the curve.",
+  "pause": 0.9
+ },
+ {
+  "scene": "rodrun",
+  "tone": "normal",
+  "text": "It climbs straight back.",
+  "pause": 1.8
+ },
+ {
+  "scene": "rodrun",
+  "tone": "normal",
+  "text": "Nobody trained it to undo us. It reads the problem again in every loop, and the problem still says, full heat.",
+  "pause": 1.0
+ },
+ {
+  "scene": "carry",
+  "tone": "normal",
+  "text": "Now a network that reads the problem only once, at the start. Same swap.",
+  "pause": 1.4
+ },
+ {
+  "scene": "carry",
+  "tone": "normal",
+  "text": "This one stays down. For good.",
+  "pause": 1.2
+ },
+ {
+  "scene": "rule",
+  "tone": "normal",
+  "text": "So that's the rule. We're not the first to see it. A loop doesn't store a push. It rebuilds its state from whatever evidence is still around.",
+  "pause": 0.5
+ },
+ {
+  "scene": "rule",
+  "tone": "normal",
+  "text": "A push only survives when nothing contradicts it.",
+  "pause": 1.3
+ },
+ {
+  "scene": "pagecmp",
+  "tone": "normal",
+  "text": "Written notes are different. When we planted a wrong step in a chain of thought, the answer followed it. Every single time.",
+  "pause": 0.6
+ },
+ {
+  "scene": "pagecmp",
+  "tone": "normal",
+  "text": "Pages remember. Loops rebuild.",
+  "pause": 1.6
+ },
+ {
+  "scene": "attack",
+  "tone": "normal",
+  "text": "This cuts both ways. We also tried to remove a refusal the model had learned by itself.",
+  "pause": 0.6
+ },
+ {
+  "scene": "attack",
+  "tone": "normal",
+  "text": "Early in the loop, the model repaired the damage. It still refused ninety-four percent of harmful requests.",
+  "pause": 0.6
+ },
+ {
+  "scene": "attack",
+  "tone": "normal",
+  "text": "At the last loop, only forty-two. In the larger model, sixteen.",
+  "pause": 0.8
+ },
+ {
+  "scene": "attack",
+  "tone": "normal",
+  "text": "So the last passes are where a guardrail works. And where an attack works.",
+  "pause": 1.5
+ },
+ {
+  "scene": "wrong",
+  "tone": "normal",
+  "text": "We also got things wrong. Before the main study, we wrote down twenty predictions. Three of them failed.",
+  "pause": 0.6
+ },
+ {
+  "scene": "wrong",
+  "tone": "normal",
+  "text": "Here's the one that bothers us. We believed that training with noise teaches a loop to clean up, and that this is why its guardrails hold better.",
+  "pause": 0.6
+ },
+ {
+  "scene": "wrong1",
+  "tone": "normal",
+  "text": "They do hold better. In forty-nine out of forty-nine pairs of networks.",
+  "pause": 0.7
+ },
+ {
+  "scene": "wrong2",
+  "tone": "thinking",
+  "text": "But those loops don't clean up more noise. So our explanation was wrong. And, um, we don't have a better one yet.",
+  "pause": 1.5
+ },
+ {
+  "scene": "limits",
+  "tone": "normal",
+  "text": "There's a lot we haven't checked. It's one kind of guardrail. In the big model, we only measured how the answer begins. And nobody has reviewed this work yet.",
+  "pause": 1.0
+ },
+ {
+  "scene": "end",
+  "tone": "normal",
+  "text": "Still, here's what we would take from it. A single early push is not a guardrail.",
+  "pause": 0.6
+ },
+ {
+  "scene": "end",
+  "tone": "normal",
+  "text": "Test with the number of loops you will actually run.",
+  "pause": 0.7
+ },
+ {
+  "scene": "end",
+  "tone": "thinking",
+  "text": "And if a loop keeps going back to the question, maybe that's where the rule belongs. In the question.",
+  "pause": 2.0
+ }
+]

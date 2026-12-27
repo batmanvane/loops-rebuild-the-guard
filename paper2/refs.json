@@ -1,0 +1,383 @@
+[
+ {
+  "key": "a221109961",
+  "label": "Anil et al. 2022",
+  "authors": [
+   "Cem Anil",
+   "Ashwini Pokle",
+   "Kaiqu Liang",
+   "Johannes Treutlein",
+   "Yuhuai Wu",
+   "Shaojie Bai",
+   "Zico Kolter",
+   "Roger Grosse"
+  ],
+  "year": "2022",
+  "title": "Path Independent Equilibrium Models Can Better Exploit Test-Time Computation",
+  "kind": "arxiv",
+  "id": "2211.09961",
+  "url": "https://arxiv.org/abs/2211.09961"
+ },
+ {
+  "key": "a261018127",
+  "label": "Olszowiec et al. 2026",
+  "authors": [
+   "Pawel Olszowiec",
+   "Paulina Tomaszewska",
+   "Maciej Żelaszczyk",
+   "Michal Byra",
+   "Neo Christopher Chung"
+  ],
+  "year": "2026",
+  "title": "Monitoring latent reasoning in looped language models",
+  "kind": "arxiv",
+  "id": "2610.18127",
+  "url": "https://arxiv.org/abs/2610.18127"
+ },
+ {
+  "key": "a251025741",
+  "label": "Zhu et al. 2025",
+  "authors": [
+   "Rui-Jie Zhu",
+   "Zixuan Wang",
+   "Kai Hua",
+   "Tianyu Zhang",
+   "Ziniu Li",
+   "Haoran Que",
+   "Boyi Wei",
+   "Zixin Wen",
+   "Fan Yin",
+   "He Xing",
+   "Lu Li",
+   "Jiajun Shi",
+   "Kaijing Ma",
+   "Shanda Li",
+   "Taylor Kergan",
+   "Andrew Smith",
+   "Xingwei Qu",
+   "Mude Hui",
+   "Bohong Wu",
+   "Qiyang Min",
+   "Hongzhi Huang",
+   "Xun Zhou",
+   "Wei Ye",
+   "Jiaheng Liu",
+   "Jian Yang",
+   "Yunfeng Shi",
+   "Chenghua Lin",
+   "Enduo Zhao",
+   "Tianle Cai",
+   "Ge Zhang",
+   "Wenhao Huang",
+   "Yoshua Bengio",
+   "Jason Eshraghian"
+  ],
+  "year": "2025",
+  "title": "Scaling Latent Reasoning via Looped Language Models",
+  "kind": "arxiv",
+  "id": "2510.25741",
+  "url": "https://arxiv.org/abs/2510.25741"
+ },
+ {
+  "key": "a260901924",
+  "label": "Wang and Reid 2026",
+  "authors": [
+   "Wenlong Wang",
+   "Fergal Reid"
+  ],
+  "year": "2026",
+  "title": "Looped Transformers under the Jacobian Lens: Does the Global Workspace Survive Recurrence?",
+  "kind": "arxiv",
+  "id": "2609.01924",
+  "url": "https://arxiv.org/abs/2609.01924"
+ },
+ {
+  "key": "a261226922",
+  "label": "Đurđević et al. 2026",
+  "authors": [
+   "Alan Đurđević",
+   "Petar Štika",
+   "Laura Majer",
+   "Jona te Lintelo",
+   "Pin-Yu Chen",
+   "Stjepan Picek"
+  ],
+  "year": "2026",
+  "title": "On Second Thought: Refusal Recovery in Looped Language Models",
+  "kind": "arxiv",
+  "id": "2612.26922",
+  "url": "https://arxiv.org/abs/2612.26922"
+ },
+ {
+  "key": "a250925239",
+  "label": "Xu and Sato 2025",
+  "authors": [
+   "Kevin Xu",
+   "Issei Sato"
+  ],
+  "year": "2025",
+  "title": "A Formal Comparison Between Chain of Thought and Latent Thought",
+  "kind": "arxiv",
+  "id": "2509.25239",
+  "url": "https://arxiv.org/abs/2509.25239"
+ },
+ {
+  "key": "a261015218",
+  "label": "Azizi et al. 2026",
+  "authors": [
+   "Seyedarmin Azizi",
+   "Erfan Baghaei Potraghloo",
+   "Arya Fayyazi",
+   "Saeid Shokoufa",
+   "Massoud Pedram"
+  ],
+  "year": "2026",
+  "title": "Running Fewer Loops Removes Refusal Behaviour in Recurrent-Depth Language Models",
+  "kind": "arxiv",
+  "id": "2610.15218",
+  "url": "https://arxiv.org/abs/2610.15218"
+ },
+ {
+  "key": "a261218672",
+  "label": "Wang et al. 2026",
+  "authors": [
+   "Mohan Wang",
+   "Yanran Li",
+   "Fengshuo Liu",
+   "Jing Wang",
+   "Atsushi Suzuki",
+   "Xiaosong Yang",
+   "Jian Jun Zhang",
+   "Lu Yin"
+  ],
+  "year": "2026",
+  "title": "Refusal Beyond Training Depth: Representation-Behavior Dissociation in Looped Language Models",
+  "kind": "arxiv",
+  "id": "2612.18672",
+  "url": "https://arxiv.org/abs/2612.18672"
+ },
+ {
+  "key": "a230808708",
+  "label": "Butlin et al. 2023",
+  "authors": [
+   "Patrick Butlin",
+   "Robert Long",
+   "Eric Elmoznino",
+   "Yoshua Bengio",
+   "Jonathan Birch",
+   "Axel Constant",
+   "George Deane",
+   "Stephen M. Fleming",
+   "Chris Frith",
+   "Xu Ji",
+   "Ryota Kanai",
+   "Colin Klein",
+   "Grace Lindsay",
+   "Matthias Michel",
+   "Liad Mudrik",
+   "Megan A. K. Peters",
+   "Eric Schwitzgebel",
+   "Jonathan Simon",
+   "Rufin VanRullen"
+  ],
+  "year": "2023",
+  "title": "Consciousness in Artificial Intelligence: Insights from the Science of Consciousness",
+  "kind": "arxiv",
+  "id": "2308.08708",
+  "url": "https://arxiv.org/abs/2308.08708"
+ },
+ {
+  "key": "a250205171",
+  "label": "Geiping et al. 2025",
+  "authors": [
+   "Jonas Geiping",
+   "Sean McLeish",
+   "Neel Jain",
+   "John Kirchenbauer",
+   "Siddharth Singh",
+   "Brian R. Bartoldson",
+   "Bhavya Kailkhura",
+   "Abhinav Bhatele",
+   "Tom Goldstein"
+  ],
+  "year": "2025",
+  "title": "Scaling up Test-Time Compute with Latent Reasoning: A Recurrent Depth Approach",
+  "kind": "arxiv",
+  "id": "2502.05171",
+  "url": "https://arxiv.org/abs/2502.05171"
+ },
+ {
+  "key": "a261221288",
+  "label": "Li et al. 2026",
+  "authors": [
+   "Anqi Li",
+   "Zhixuan Ge",
+   "Jiarong Qian",
+   "Wei Qiu"
+  ],
+  "year": "2026",
+  "title": "Looped Transformers Share One Feature Space and Repair Removed Features",
+  "kind": "arxiv",
+  "id": "2612.21288",
+  "url": "https://arxiv.org/abs/2612.21288"
+ },
+ {
+  "key": "a250711473",
+  "label": "Korbak et al. 2025",
+  "authors": [
+   "Tomek Korbak",
+   "Mikita Balesni",
+   "Elizabeth Barnes",
+   "Yoshua Bengio",
+   "Joe Benton",
+   "Joseph Bloom",
+   "Mark Chen",
+   "Alan Cooney",
+   "Allan Dafoe",
+   "Anca Dragan",
+   "Scott Emmons",
+   "Owain Evans",
+   "David Farhi",
+   "Ryan Greenblatt",
+   "Dan Hendrycks",
+   "Marius Hobbhahn",
+   "Evan Hubinger",
+   "Geoffrey Irving",
+   "Erik Jenner",
+   "Daniel Kokotajlo",
+   "Victoria Krakovna",
+   "Shane Legg",
+   "David Lindner",
+   "David Luan",
+   "Aleksander Mądry",
+   "Julian Michael",
+   "Neel Nanda",
+   "Dave Orr",
+   "Jakub Pachocki",
+   "Ethan Perez",
+   "Mary Phuong",
+   "Fabien Roger",
+   "Joshua Saxe",
+   "Buck Shlegeris",
+   "Martín Soto",
+   "Eric Steinberger",
+   "Jasmine Wang",
+   "Wojciech Zaremba",
+   "Bowen Baker",
+   "Rohin Shah",
+   "Vlad Mikulik"
+  ],
+  "year": "2025",
+  "title": "Chain of Thought Monitorability: A New and Fragile Opportunity for AI Safety",
+  "kind": "arxiv",
+  "id": "2507.11473",
+  "url": "https://arxiv.org/abs/2507.11473"
+ },
+ {
+  "key": "a230715043",
+  "label": "Zou et al. 2023",
+  "authors": [
+   "Andy Zou",
+   "Zifan Wang",
+   "Nicholas Carlini",
+   "Milad Nasr",
+   "J. Zico Kolter",
+   "Matt Fredrikson"
+  ],
+  "year": "2023",
+  "title": "Universal and Transferable Adversarial Attacks on Aligned Language Models",
+  "kind": "arxiv",
+  "id": "2307.15043",
+  "url": "https://arxiv.org/abs/2307.15043"
+ },
+ {
+  "key": "simmons2026",
+  "label": "Simmons 2026",
+  "authors": [
+   "Josh C. Simmons"
+  ],
+  "year": "2026",
+  "title": "Architectural self-repair vs. late-pass collapse: How looped transformers guard refusal",
+  "kind": "zenodo",
+  "id": "10.5281/zenodo.24601720",
+  "url": "https://doi.org/10.5281/zenodo.24601720"
+ },
+ {
+  "key": "dylanler2026",
+  "label": "dylanler 2026",
+  "authors": [
+   "dylanler"
+  ],
+  "org": true,
+  "year": "2026",
+  "title": "loop-depth-tom-tradeoff: Testing whether extra latent loops erase pedagogical Theory-of-Mind steering vectors",
+  "kind": "github",
+  "url": "https://github.com/dylanler/loop-depth-tom-tradeoff"
+ },
+ {
+  "key": "ericzhou122026",
+  "label": "ericzhou12 2026",
+  "authors": [
+   "ericzhou12"
+  ],
+  "org": true,
+  "year": "2026",
+  "title": "looped-interp: Interpretability experiments on looped (recurrent-depth) language models",
+  "kind": "github",
+  "url": "https://github.com/ericzhou12/looped-interp"
+ },
+ {
+  "key": "taeztb2026",
+  "label": "taeztb 2026",
+  "authors": [
+   "taeztb"
+  ],
+  "org": true,
+  "year": "2026",
+  "title": "looped-steering-vectors",
+  "kind": "github",
+  "url": "https://github.com/taeztb/looped-steering-vectors"
+ },
+ {
+  "key": "tm2026a",
+  "label": "Thinking Machines 2026a",
+  "authors": [
+   "Thinking Machines"
+  ],
+  "org": true,
+  "year": "2026a",
+  "title": "Inkling 2 Mini",
+  "kind": "hf",
+  "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini"
+ },
+ {
+  "key": "tm2026b",
+  "label": "Thinking Machines 2026b",
+  "authors": [
+   "Thinking Machines"
+  ],
+  "org": true,
+  "year": "2026b",
+  "title": "TML-d24-varloop-research",
+  "kind": "hf",
+  "url": "https://huggingface.co/thinkingmachines/TML-d24-varloop-research"
+ },
+ {
+  "key": "taori2023",
+  "label": "Taori et al. 2023",
+  "authors": [
+   "Rohan Taori",
+   "Ishaan Gulrajani",
+   "Tianyi Zhang",
+   "Yann Dubois",
+   "Xuechen Li",
+   "Carlos Guestrin",
+   "Percy Liang",
+   "Tatsunori B. Hashimoto"
+  ],
+  "year": "2023",
+  "title": "Stanford Alpaca: An Instruction-following LLaMA model",
+  "kind": "github",
+  "url": "https://github.com/tatsu-lab/stanford_alpaca"
+ }
+]

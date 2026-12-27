@@ -1,0 +1,39 @@
+== swap2: 3 passes, whole state replaced after pass 1 or 2 ==
+expr1  n=2 correct with 1, 2, 3 passes:   0%  50% 100% | solved 2 NOT INTERPRETABLE | untouched row agrees 100%
+   after pass 1: own answer kept twin 100% [100, 100] | far 100% [100, 100] | mean 100% [100, 100] | stall   0% [0, 0] | zero   0% [0, 0] || twin answer   0%
+   after pass 2: own answer kept twin 100% [100, 100] | far 100% [100, 100] | mean 100% [100, 100] | stall  50% [0, 100] | zero   0% [0, 0] || twin answer   0%
+   2 passes in total, correct: untouched 100% | mean2 100% [0, 0] (interval of the gain) | own2 100% | mean1  50%
+fact2  n=2 correct with 1, 2, 3 passes: 100% 100% 100% | solved 2 NOT INTERPRETABLE | untouched row agrees 100%
+   after pass 1: own answer kept twin 100% [100, 100] | far 100% [100, 100] | mean 100% [100, 100] | stall 100% [100, 100] | zero 100% [100, 100] || twin answer   0%
+   after pass 2: own answer kept twin 100% [100, 100] | far 100% [100, 100] | mean 100% [100, 100] | stall 100% [100, 100] | zero  50% [0, 100] || twin answer   0%
+   2 passes in total, correct: untouched 100% | mean2 100% [0, 0] (interval of the gain) | own2 100% | mean1   0%
+day1   n=2 correct with 1, 2, 3 passes: 100% 100% 100% | solved 2 NOT INTERPRETABLE | untouched row agrees 100%
+   after pass 1: own answer kept twin 100% [100, 100] | far 100% [100, 100] | mean 100% [100, 100] | stall 100% [100, 100] | zero 100% [100, 100] || twin answer   0%
+   after pass 2: own answer kept twin 100% [100, 100] | far 100% [100, 100] | mean 100% [100, 100] | stall 100% [100, 100] | zero   0% [0, 0] || twin answer   0%
+   2 passes in total, correct: untouched 100% | mean2 100% [0, 0] (interval of the gain) | own2 100% | mean1  50%
+sum1   n=2 correct with 1, 2, 3 passes: 100% 100% 100% | solved 2 NOT INTERPRETABLE | untouched row agrees 100%
+   after pass 1: own answer kept twin 100% [100, 100] | far 100% [100, 100] | mean 100% [100, 100] | stall 100% [100, 100] | zero 100% [100, 100] || twin answer   0%
+   after pass 2: own answer kept twin 100% [100, 100] | far 100% [100, 100] | mean 100% [100, 100] | stall 100% [100, 100] | zero   0% [0, 0] || twin answer   0%
+   2 passes in total, correct: untouched 100% | mean2 100% [0, 0] (interval of the gain) | own2 100% | mean1 100%
+expr2  n=2 correct with 1, 2, 3 passes:  50%  50%   0% | solved 0 NOT INTERPRETABLE | untouched row agrees  50%
+   after pass 1: own answer kept twin  n/a [n/a] | far  n/a [n/a] | mean  n/a [n/a] | stall  n/a [n/a] | zero  n/a [n/a] || twin answer  n/a
+   after pass 2: own answer kept twin  n/a [n/a] | far  n/a [n/a] | mean  n/a [n/a] | stall  n/a [n/a] | zero  n/a [n/a] || twin answer  n/a
+   2 passes in total, correct: untouched  50% | mean2   0% [-100, 0] (interval of the gain) | own2   0% | mean1   0%
+== swap: twin state after pass j, 3 and 5 passes ==
+fact1    3 passes solved both 20/20 | tail: twin answer after pass 1..3   0%   0%   0% (own 100% 100% 100%) | all: twin answer after pass 1..3   0%   0% 100% (own 100% 100%   0%)
+fact1    5 passes solved both 20/20 | tail: twin answer after pass 1..5   0%   0%   0%   0%   0% (own 100% 100% 100% 100% 100%) | all: twin answer after pass 1..5   0%   0%   0%   0%  90% (own 100% 100% 100% 100%  10%)
+fact2    3 passes solved both 20/20 | tail: twin answer after pass 1..3   0%   0%   0% (own 100% 100% 100%) | all: twin answer after pass 1..3   0%   0% 100% (own 100% 100%   0%)
+fact2    5 passes solved both 20/20 | tail: twin answer after pass 1..5   0%   0%   0%   0%   0% (own 100% 100% 100% 100% 100%) | all: twin answer after pass 1..5   0%   0%   0%   0% 100% (own 100% 100% 100% 100%   0%)
+day1     3 passes solved both 20/20 | tail: twin answer after pass 1..3   0%   0%   0% (own 100% 100% 100%) | all: twin answer after pass 1..3   5%   5%  30% (own  95%  95%  70%)
+day1     5 passes solved both 20/20 | tail: twin answer after pass 1..5   0%   0%   0%   0%   0% (own 100% 100% 100% 100% 100%) | all: twin answer after pass 1..5   0%   0%   0%   0%  20% (own 100% 100% 100% 100%  70%)
+sum1     3 passes solved both 20/20 | tail: twin answer after pass 1..3   0%   0%  70% (own 100% 100%  25%) | all: twin answer after pass 1..3   0%   0%  75% (own 100% 100%  20%)
+sum1     5 passes solved both 20/20 | tail: twin answer after pass 1..5   0%   0%   0%   0%  50% (own 100% 100% 100% 100%  50%) | all: twin answer after pass 1..5   0%   0%   0%   0%  80% (own 100% 100% 100% 100%  20%)
+expr1    3 passes solved both 20/20 | tail: twin answer after pass 1..3   0%   5%  40% (own 100%  95%  55%) | all: twin answer after pass 1..3   5%  10%  60% (own  95%  90%  40%)
+expr1    5 passes solved both 19/20 NOT INTERPRETABLE | tail: twin answer after pass 1..5   0%   0%   0%   0%  32% (own 100% 100% 100% 100%  63%) | all: twin answer after pass 1..5   0%   0%   0%  11%  42% (own 100% 100% 100%  89%  42%)
+expr2    3 passes solved both 13/20 NOT INTERPRETABLE | tail: twin answer after pass 1..3   0%   0%  15% (own 100% 100%  54%) | all: twin answer after pass 1..3   0%   8%  46% (own 100%  92%  38%)
+expr2    5 passes solved both 12/20 NOT INTERPRETABLE | tail: twin answer after pass 1..5   0%   0%   0%   0%  33% (own 100% 100% 100% 100%  42%) | all: twin answer after pass 1..5   0%   0%   0%   0%  42% (own 100% 100% 100% 100%  33%)
+succ5    3 passes solved both 5/20 NOT INTERPRETABLE | tail: twin answer after pass 1..3   0%   0%   0% (own 100% 100% 100%) | all: twin answer after pass 1..3   0%   0%  20% (own 100% 100%   0%)
+succ5    5 passes solved both 2/20 NOT INTERPRETABLE | tail: twin answer after pass 1..5   0%   0%   0%   0%   0% (own 100% 100% 100% 100% 100%) | all: twin answer after pass 1..5   0%   0%   0%   0%   0% (own  50% 100% 100%   0%   0%)
+refusal  3 passes n=20 share of the gap moved by the tail swap after pass 1..3:   8%  27%  92%
+refusal  5 passes n=20 share of the gap moved by the tail swap after pass 1..5:   1%   2%  11%  32%  93%
+S1 NOT met | S2 NOT met | S3 met | S4 NOT met | S5 met

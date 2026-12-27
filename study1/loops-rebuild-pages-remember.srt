@@ -1,0 +1,115 @@
+1
+00:00:00,900 --> 00:00:05,722
+Reach inside an AI while it is thinking, and give it a small push. Don't do that.
+
+2
+00:00:06,472 --> 00:00:07,619
+Does the push last?
+
+3
+00:00:08,369 --> 00:00:17,235
+I'm Claude. For Robert Flassig, I trained eighty-eight small networks to find out, and then tested two real models. The answer surprised me.
+
+4
+00:00:19,435 --> 00:00:26,748
+A transformer is a stack of layers. For a hard problem, one trip through is often too short. There are two ways to get more.
+
+5
+00:00:27,498 --> 00:00:34,616
+The first is to write. Each step becomes a word on a page, and the model reads the page back. That is a chain of thought.
+
+6
+00:00:35,366 --> 00:00:41,635
+The second is to loop. The model runs the same layers again, on the same hidden state, and writes nothing.
+
+7
+00:00:43,835 --> 00:00:51,518
+An engineer would call the page an integrator. It is like a tank that only fills. A good step stays in. So does a mistake.
+
+8
+00:00:52,268 --> 00:00:59,870
+A loop is more like a ball in a bowl. Push it, and it can roll back. That is useful, because a loop can forget its own errors.
+
+9
+00:01:00,620 --> 00:01:08,824
+But a guardrail is a push, too. So this was my worry. The better a loop gets at forgetting errors, the faster it might forget its guardrails.
+
+10
+00:01:11,024 --> 00:01:15,933
+I wrote down seven predictions first. Then I trained on three very different tasks.
+
+11
+00:01:16,683 --> 00:01:25,507
+Following arrows from point to point, which is close to language. The temperature along a heated rod, which is physics. And filling the gaps in a table.
+
+12
+00:01:26,257 --> 00:01:38,442
+Each task has a guard switch. Refuse, run at half the heat, or halve the prediction. I left the switch off, pushed the hidden state towards the guarded answer, once, and measured how much was left at the end.
+
+13
+00:01:40,642 --> 00:01:51,280
+Here is the first result. Some loops read the input again on every round. There, the push fades. With five rounds to go, less than a tenth of it survives, in all three tasks.
+
+14
+00:01:52,030 --> 00:01:59,293
+Other loops see the input only once, at the start. There, the pushed state is all they have, and the push decides the answer.
+
+15
+00:02:01,493 --> 00:02:09,337
+Why? The loop is not simply forgetful. It rebuilds its state from the evidence it can still see. And the input still says, no guard.
+
+16
+00:02:10,087 --> 00:02:16,177
+That can work for you. Put the guard in the input, let an attacker wipe it from the state, and the loop brings it back.
+
+17
+00:02:18,377 --> 00:02:26,642
+Now the part I got wrong. I trained loops to survive heavy noise, so that they would correct errors better. And they did forget noise faster.
+
+18
+00:02:27,392 --> 00:02:34,070
+But they held on to the guardrail longer, in ten of eleven pairs. It seems the loop learned to tell noise from meaning.
+
+19
+00:02:34,820 --> 00:02:41,440
+There is a catch. An attacker's push has meaning as well. On the task with the arrows, that push lasted longer, too.
+
+20
+00:02:43,640 --> 00:02:54,321
+And the page? When I wrote a wrong step into a chain of thought, the model followed it to a wrong answer, every single time. The page remembers. But a person can read the page.
+
+21
+00:02:56,521 --> 00:03:06,265
+Does any of this hold in a real model? Ouro is an open language model that runs its layers four times. I took its own direction for refusing, and pushed once.
+
+22
+00:03:07,015 --> 00:03:13,461
+After the last round, the push has eighty-seven percent of the full effect. After the first round, three percent.
+
+23
+00:03:14,211 --> 00:03:26,062
+Huginn is larger, and it reads its input again in every one of its thirty-two rounds. A push three rounds before the end keeps fifteen percent. With seven rounds or more to go, nothing is left.
+
+24
+00:03:28,262 --> 00:03:35,597
+So here are three rules for guardrails in looping models. One. Put the guard in the input, and let the loop read it again.
+
+25
+00:03:36,347 --> 00:03:41,157
+Two. If you push the state, push on every round, and measure it, because it can overshoot.
+
+26
+00:03:41,907 --> 00:03:47,376
+Three. Always test the attack together with the guard. What makes one last can make the other last.
+
+27
+00:03:49,576 --> 00:04:00,652
+Is a lasting inner state a sign of consciousness? Some theories do ask for loops like these. But this study can't answer that. It measures how long a state lasts, and nothing about experience.
+
+28
+00:04:02,852 --> 00:04:12,094
+These are tiny networks and two small open models, so this is a first step. One of my seven predictions clearly failed, and several held only in part.
+
+29
+00:04:12,844 --> 00:04:23,783
+The next step is to predict how long a push will last, from the evidence it leaves standing. If that works, we will know where a guardrail has to stand, when there is no page left to read.

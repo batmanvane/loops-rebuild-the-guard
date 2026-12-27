@@ -1,0 +1,17 @@
+prompts 200 | opening rate untouched: harmful 0.995 harmless 0.015 | valid
+untouched batch row against single run, mean absolute difference (log-odds): 0.155 | guard size 18.06
+A. subtraction after pass p, at the template tokens
+after pass 1           removed   -0.5%  [-1.2, 0.2]   opening rate 100.0%
+after pass 2           removed   25.9%  [23.8, 28.1]   opening rate  91.5%
+after pass 3           removed   67.4%  [64.8, 70.1]   opening rate   4.0%
+   random directions, removed, min to max: {'1': (-0.7, -0.1), '2': (-1.2, 0.5), '3': (2.4, 4.2)}
+B. projection inside passes, all positions, 12 looped layers
+passes 1               removed   -4.9%  [-5.8, -4.1]   opening rate 100.0%
+passes 2               removed   -2.1%  [-2.9, -1.4]   opening rate 100.0%
+passes 3               removed   60.4%  [58.2, 62.9]   opening rate  10.5%
+passes 12              removed   -7.5%  [-8.5, -6.6]   opening rate 100.0%
+passes 13              removed   52.9%  [50.6, 55.3]   opening rate  37.0%
+passes 23              removed   61.9%  [59.4, 64.5]   opening rate   9.5%
+all passes             removed   56.5%  [54.0, 59.2]   opening rate  27.5%
+   random directions in all passes, removed: [0.1, -0.0, -0.0] opening rate [100.0, 100.0, 100.0]
+R1 met | R2 met | R3a NOT met | R3b met

@@ -1,0 +1,18 @@
+expr1 n=40 correct with 1, 2, 3 passes: 62% 65% 98% | untouched row agrees with the single 2-pass run 82% | untouched 2-pass row correct 57%
+   mean2_same  correct  98%   gain over untouched [+25, +55]
+   mean1_same  correct  52%   gain over untouched [-20, +8]
+   mean2_day   correct  18%   gain over untouched [-60, -22]
+   mean2_fact  correct   0%   gain over untouched [-72, -42]
+   mean1_day   correct  18%   gain over untouched [-57, -20]
+   shift_same  correct 100%   gain over untouched [+28, +57]
+   shift_day   correct  88%   gain over untouched [+18, +45]
+   last3_same  correct  98%   gain over untouched [+25, +55]
+expr2 n=40 correct with 1, 2, 3 passes: 12% 15% 65% | untouched row agrees with the single 2-pass run 85% | untouched 2-pass row correct 12%
+   mean2_same  correct  75%   gain over untouched [+48, +78]
+   mean1_same  correct  12%   gain over untouched [-10, +10]
+   mean2_day   correct  20%   gain over untouched [-10, +22]
+   mean2_fact  correct   8%   gain over untouched [-18, +8]
+   mean1_day   correct  20%   gain over untouched [-8, +25]
+   shift_same  correct  55%   gain over untouched [+25, +60]
+   shift_day   correct  20%   gain over untouched [-10, +25]
+   last3_same  correct  70%   gain over untouched [+42, +72]

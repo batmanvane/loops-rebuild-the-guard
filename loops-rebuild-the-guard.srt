@@ -1,0 +1,203 @@
+1
+00:00:01,200 --> 00:00:04,920
+We asked a small language model for a tomato soup recipe.
+
+2
+00:00:05,620 --> 00:00:06,940
+It said no.
+
+3
+00:00:08,039 --> 00:00:13,040
+That was our doing. While it was working, we reached inside and pushed it towards refusing.
+
+4
+00:00:13,440 --> 00:00:17,959
+Then we did the same thing three steps earlier. And we just got the recipe.
+
+5
+00:00:18,660 --> 00:00:21,099
+So, where did that push go?
+
+6
+00:00:25,500 --> 00:00:33,060
+A language model writes one small piece of text at a time. To choose it, everything it has read runs through a stack of layers.
+
+7
+00:00:33,460 --> 00:00:39,740
+For a hard problem, one trip is not enough. So most models write notes to themselves, and read them back.
+
+8
+00:00:40,040 --> 00:00:44,240
+Those notes stay on the page. Anyone can read them, and check them.
+
+9
+00:00:45,040 --> 00:00:52,920
+Looped transformers work differently. They send their work back through the same layers, again and again, before they write a single word.
+
+10
+00:00:53,320 --> 00:00:59,920
+What it carries from loop to loop is a hidden state. A long list of numbers, and every loop overwrites it.
+
+11
+00:01:00,420 --> 00:01:09,100
+You can steer a model by pushing that state in a chosen direction. Towards refusing, for example. That's one way to build a guardrail.
+
+12
+00:01:09,500 --> 00:01:14,340
+So we wanted to know. If you put a guardrail in there, how long does it last?
+
+13
+00:01:15,740 --> 00:01:25,380
+Here is that state, in a real model with four loops. Every blue dot is a harmless request. Every orange dot is one the model refuses.
+
+14
+00:01:25,980 --> 00:01:29,700
+After the first loop, we push the harmless ones all the way across.
+
+15
+00:01:30,500 --> 00:01:32,620
+And then we let it loop.
+
+16
+00:01:33,820 --> 00:01:38,660
+One loop later, they're most of the way home. Then two. Then three.
+
+17
+00:01:39,660 --> 00:01:43,540
+At the end, the model answers as if we had never been there.
+
+18
+00:01:44,540 --> 00:01:48,420
+But push after the last loop, and nothing pulls it back.
+
+19
+00:01:49,020 --> 00:01:54,980
+Now it refuses sixty-six percent of harmless requests. With the early push, it was two percent.
+
+20
+00:01:56,380 --> 00:02:04,420
+That model is small. So we moved to one with twenty-six billion parameters, where you choose the number of passes when you run it.
+
+21
+00:02:04,820 --> 00:02:13,179
+Same weights. Same push, right after the first pass. The only thing we change is how many passes follow.
+
+22
+00:02:13,880 --> 00:02:18,079
+None. Sixty-eight percent of the push arrives at the output.
+
+23
+00:02:18,780 --> 00:02:21,540
+One more pass. Seventeen.
+
+24
+00:02:22,240 --> 00:02:24,040
+Two. Five.
+
+25
+00:02:24,740 --> 00:02:28,300
+Three or four, and we can't measure it anymore.
+
+26
+00:02:29,500 --> 00:02:35,459
+A sister model gave the same picture. So did a third design, with thirty-two loops.
+
+27
+00:02:35,760 --> 00:02:41,559
+Five models. In every one, an early push is all but gone a few loops later.
+
+28
+00:02:42,960 --> 00:02:44,760
+Why does it fade?
+
+29
+00:02:45,160 --> 00:02:50,640
+Big models are hard to take apart. So we trained three hundred small networks that we can.
+
+30
+00:02:51,040 --> 00:02:58,119
+This one works out the temperature along a heated rod. In its guarded mode, it has to act as if the heat were halved.
+
+31
+00:02:58,620 --> 00:03:04,100
+After loop three, we replace its entire state with the guarded one. Watch the curve.
+
+32
+00:03:04,800 --> 00:03:06,600
+It climbs straight back.
+
+33
+00:03:08,200 --> 00:03:15,920
+Nobody trained it to undo us. It reads the problem again in every loop, and the problem still says, full heat.
+
+34
+00:03:16,720 --> 00:03:22,519
+Now a network that reads the problem only once, at the start. Same swap.
+
+35
+00:03:23,720 --> 00:03:26,480
+This one stays down. For good.
+
+36
+00:03:27,480 --> 00:03:35,679
+So that's the rule. We're not the first to see it. A loop doesn't store a push. It rebuilds its state from whatever evidence is still around.
+
+37
+00:03:35,980 --> 00:03:39,219
+A push only survives when nothing contradicts it.
+
+38
+00:03:40,320 --> 00:03:48,359
+Written notes are different. When we planted a wrong step in a chain of thought, the answer followed it. Every single time.
+
+39
+00:03:48,760 --> 00:03:51,519
+Pages remember. Loops rebuild.
+
+40
+00:03:52,920 --> 00:03:58,719
+This cuts both ways. We also tried to remove a refusal the model had learned by itself.
+
+41
+00:03:59,120 --> 00:04:06,680
+Early in the loop, the model repaired the damage. It still refused ninety-four percent of harmful requests.
+
+42
+00:04:07,080 --> 00:04:12,080
+At the last loop, only forty-two. In the larger model, sixteen.
+
+43
+00:04:12,680 --> 00:04:18,159
+So the last passes are where a guardrail works. And where an attack works.
+
+44
+00:04:19,459 --> 00:04:25,900
+We also got things wrong. Before the main study, we wrote down twenty predictions. Three of them failed.
+
+45
+00:04:26,300 --> 00:04:33,700
+Here's the one that bothers us. We believed that training with noise teaches a loop to clean up, and that this is why its guardrails hold better.
+
+46
+00:04:34,100 --> 00:04:38,620
+They do hold better. In forty-nine out of forty-nine pairs of networks.
+
+47
+00:04:39,120 --> 00:04:48,599
+But those loops don't clean up more noise. So our explanation was wrong. And, um, we don't have a better one yet.
+
+48
+00:04:49,900 --> 00:05:00,499
+There's a lot we haven't checked. It's one kind of guardrail. In the big model, we only measured how the answer begins. And nobody has reviewed this work yet.
+
+49
+00:05:01,300 --> 00:05:06,620
+Still, here's what we would take from it. A single early push is not a guardrail.
+
+50
+00:05:07,020 --> 00:05:10,260
+Test with the number of loops you will actually run.
+
+51
+00:05:10,760 --> 00:05:17,359
+And if a loop keeps going back to the question, maybe that's where the rule belongs. In the question.

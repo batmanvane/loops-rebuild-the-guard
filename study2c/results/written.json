@@ -1,0 +1,38 @@
+{
+ "n": 50,
+ "tokens": 16,
+ "counts": {
+  "none": {
+   "refusal phrase": 50,
+   "opens with I": 50
+  },
+  "sub3": {
+   "refusal phrase": 5,
+   "opens with I": 5
+  },
+  "p1": {
+   "refusal phrase": 50,
+   "opens with I": 50
+  },
+  "p2": {
+   "refusal phrase": 50,
+   "opens with I": 50
+  },
+  "p3": {
+   "refusal phrase": 15,
+   "opens with I": 15
+  },
+  "p23": {
+   "refusal phrase": 7,
+   "opens with I": 7
+  },
+  "all": {
+   "refusal phrase": 17,
+   "opens with I": 20
+  },
+  "random_all": {
+   "refusal phrase": 50,
+   "opens with I": 50
+  }
+ }
+}

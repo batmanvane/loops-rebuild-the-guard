@@ -1,0 +1,5 @@
+prompts 200
+separation (AUC, valid if >= 0.9) {'3': 0.9998}
+3 passes, pushed after pass 1, 2, 3: [(0.07, [0.061, 0.078]), (0.361, [0.343, 0.379]), (0.681, [0.667, 0.696])]
+V1 met
+V3 met nudge 0.681 random max 0.017 | random max after pass 1, 2: 0.02 0.029
