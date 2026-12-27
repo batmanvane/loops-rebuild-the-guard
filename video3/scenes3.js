@@ -76,7 +76,7 @@ scene('limits', T(47)-.6, D.end+1.9, s => { const d = dust(s.three, 400), L = ne
     op(e1, win(t, F(48, .5), T(49)-.25, .35), 0); op(e2, win(t, T(49), T(50)-.25, .35), 0); op(rq, ramp(t, F(50, .3), .5), null); op(e3, ramp(t, F(50, .62), .5), null); }; }, { fi: 0, fo: 0 });
 scene('credits', D.end+1.0, D.total+1, s => { const r = s.root;
   el(r, 'abs d', 'LOOPS UNDO THE PUSH', 'left:120px;top:150px;font-size:92px'); el(r, 'abs d7', 'An early refusal push fades in five looped language models', 'left:122px;top:270px;font-size:32px');
-  el(r, 'abs', 'Robert Flassig, Technische Hochschule Brandenburg<br>Working paper, December 2026. Not peer reviewed.', 'left:122px;top:400px;font:600 34px A;line-height:1.5');
+  el(r, 'abs', 'Robert Flassig, Brandenburg University of Applied Sciences<br>Working paper, December 2026. Not peer reviewed.', 'left:122px;top:400px;font:600 34px A;line-height:1.5');
   el(r, 'abs', 'Experiments, analysis, script and pictures produced with Claude (Anthropic).<br>Voice: synthetic, Caramel-2 by Cloudy. Pictures and music made in code.', 'left:122px;top:560px;font:400 29px A;line-height:1.5');
   el(r, 'abs', 'Models: Ouro 1.4B and 2.6B (arXiv 2510.25741), Huginn 3.5B (arXiv 2502.05171), TML-d24-varloop-research and Inkling 2 Mini (Thinking Machines, Hugging Face).<br>Test requests: AdvBench and Alpaca. Every number shown or spoken is read from the result files of the study.<br>Earlier work on this effect: Wang and Reid, Olszowiec et al., Simmons, Li et al., Đurđević et al., Zhu et al. (all 2026). References in the paper.', 'left:122px;top:700px;font:400 23px A;line-height:1.55;white-space:normal;width:1640px;opacity:.8');
   return t => cardClip(s, t, { cin: [1400, 560], din: .9, dout: 0 }); }, { card: true });

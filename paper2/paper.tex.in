@@ -21,7 +21,7 @@
 {\sffamily\bfseries\fontsize{21}{25}\selectfont Loops undo the push\par}\vspace{4pt}
 {\sffamily\fontsize{13}{16.5}\selectfont An early refusal push fades in five looped language models, up to 26B parameters\par}\vspace{11pt}
 {\fontsize{11.5}{14}\selectfont Robert Flassig\par}\vspace{2pt}
-{\small\itshape Technische Hochschule Brandenburg\par}\vspace{6pt}
+{\small\itshape Brandenburg University of Applied Sciences\par}\vspace{6pt}
 {\footnotesize\color{gr}Experiments, analysis and text produced with Claude (Anthropic). Reviewed and revised by Robert Flassig. First version 25 December 2026; the removal test and a side note were added on 26 December. Revised on 27 December after a review by seven Claude agents: claims narrowed, omitted results and missing references added, title changed from ``Loops rebuild the guard''. No model was run for the revision.\par}
 \vspace{9pt}\hrule height .4pt\vspace{16pt}}]
 \thispagestyle{first}
