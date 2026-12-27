@@ -1,0 +1,32 @@
+# A release with a tag such as v1.1.0 prepares a new version of the Zenodo record as a draft.
+# Started by hand ("Run workflow") it only tests the token. The film release (tag "film") is ignored.
+name: Zenodo draft
+on:
+  release:
+    types: [published]
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency: zenodo
+jobs:
+  zenodo:
+    if: github.event_name == 'workflow_dispatch' || startsWith(github.event.release.tag_name, 'v')
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      TAG: ${{ github.event.release.tag_name }}
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          persist-credentials: false
+      - name: Test the token
+        env:
+          ZENODO_TOKEN: ${{ secrets.ZENODO_TOKEN }}
+        run: python3 tools/zenodo_version.py check
+      - name: Prepare the draft
+        if: github.event_name == 'release'
+        env:
+          ZENODO_TOKEN: ${{ secrets.ZENODO_TOKEN }}
+        run: |
+          git archive --format=zip --prefix=loops-undo-the-push/ -o "$RUNNER_TEMP/code.zip" HEAD
+          python3 tools/zenodo_version.py draft "$TAG" "$RUNNER_TEMP/code.zip"
