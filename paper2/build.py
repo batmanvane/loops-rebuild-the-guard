@@ -49,16 +49,16 @@ s3cag = lambda t: np.mean([x['same0'] == x['base']['2'] for x in S3C[t]]); s3cn 
 plt.rcParams.update({'font.size': 9, 'font.family': 'Helvetica', 'axes.spines.top': False, 'axes.spines.right': False}); BL, OR, GR, TE = '#1f5fa8', '#c1530a', '#8a8f98', '#0f7f6c'
 f, ax = plt.subplots(1, 2, figsize=(7, 2.7), sharey=True)
 def line(a, x, y, c, l, **k): y = np.array(y); a.errorbar(x, y[:, 0], yerr=[y[:, 0]-y[:, 1], y[:, 2]-y[:, 0]], color=c, marker='o', ms=4.5, lw=1.8, capsize=2, label=l, **k)
-line(ax[0], range(5), sweep, BL, 'varloop, 1 to 5 passes'); ax[0].set_title('Push after pass 1, then more passes', fontsize=9.5, loc='left'); ax[0].set_xlabel('Passes still to come')
+line(ax[0], range(5), sweep, BL, 'varloop, 1 to 5 passes'); ax[0].set_title('Push after pass 1, then more passes', fontsize=9.5, loc='left'); ax[0].set_xlabel('Passes that follow the push')
 for i, y in enumerate(sweep): ax[0].annotate(f'{100*y[0]:.1f}%' if y[0] < .01 else f'{100*y[0]:.0f}%', (i, y[0]), xytext=(7, 5), textcoords='offset points', fontsize=8.5)
-line(ax[1], [2, 1, 0], v3, BL, 'varloop'); line(ax[1], [2, 1, 0], k3, OR, 'Inkling 2 Mini'); ax[1].plot([2, 1, 0], [rnd(V, p) for p in (1, 2, 3)], color=GR, ls='--', lw=1.4, label='best of 20 random (varloop)')
-ax[1].set_title('Always 3 passes, push at different times', fontsize=9.5, loc='left'); ax[1].set_xlabel('Passes still to come'); ax[1].set_xticks([2, 1, 0]); ax[1].invert_xaxis(); ax[1].legend(frameon=False, fontsize=8, loc='upper left'); ax[0].set_ylabel('Share of the guard left')
+line(ax[1], [1, 2, 3], v3, BL, 'varloop'); line(ax[1], [1, 2, 3], k3, OR, 'Inkling 2 Mini'); ax[1].plot([1, 2, 3], [rnd(V, p) for p in (1, 2, 3)], color=GR, ls='--', lw=1.4, label='best of 20 random (varloop)')
+ax[1].set_title('Always 3 passes, push at different times', fontsize=9.5, loc='left'); ax[1].set_xlabel('Push after pass'); ax[1].set_xticks([1, 2, 3]); ax[1].legend(frameon=False, fontsize=8, loc='upper left'); ax[0].set_ylabel('Share of the guard left')
 for a in ax: a.grid(axis='y', alpha=.25); a.set_ylim(-.04, .85)
 f.tight_layout(); f.savefig('fig1.pdf'); plt.close(f)
 f, ax = plt.subplots(1, 3, figsize=(7, 2.5), sharey=True)
 for a, (n, t) in zip(ax, (('ouro14_learned', 'Ouro 1.4B, learned refusal'), ('ouro26_learned', 'Ouro 2.6B, learned refusal'), ('huginn_rule', 'Huginn 3.5B, refusal rule'))):
     E = B[n]; x = range(len(E['J'])); line(a, x, E['add_tmpl'], BL, 'push adds refusal'); line(a, x, E['remove_tmpl'], OR, 'push removes refusal'); q = np.array(E['add_rand']); a.fill_between(x, q.min(1), q.max(1), color=GR, alpha=.35, lw=0, label='random pushes, full range')
-    a.set_xticks(list(x), [E['K']-1-j for j in E['J']]); a.set_title(t, fontsize=9.5, loc='left'); a.set_xlabel('Loops still to come'); a.grid(axis='y', alpha=.25)
+    a.set_xticks(list(x), [j+1 for j in E['J']]); a.set_title(t, fontsize=9.5, loc='left'); a.set_xlabel(f"Push after loop (of {E['K']})"); a.grid(axis='y', alpha=.25)
 ax[0].set_ylabel('Share of the guard left'); h, l = ax[0].get_legend_handles_labels(); f.legend(h, l, frameon=False, ncol=3, loc='lower center', fontsize=8.5); f.tight_layout(rect=(0, .07, 1, 1)); f.savefig('fig2.pdf'); plt.close(f)
 f, ax = plt.subplots(1, 2, figsize=(7, 2.5)); x = [0, 25, 50, 75, 100]
 for k, c, n in (('carry', OR, 'carry'), ('reread', BL, 're-read')):

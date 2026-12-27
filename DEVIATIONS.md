@@ -46,3 +46,8 @@ one sentence that points to it; four pointers to the figures were added. No resu
 ## 27 December 2026: public repository
 "Data and code availability" in the paper now links to the public repository and names the licences (code MIT; text, figures and film CC BY 4.0).
 No result and no number changed.
+
+## 27 December 2026: direction of the horizontal axes
+Robert noted that the axis "still to come" counted down. In the paper, Figure 1 (right) and Figure 2 now show the pass or loop after which the
+push was given, counting up; one sentence on Huginn names the loops to match. In the film, the scene with all five models keeps the countdown
+(the models differ in length) and now marks "early push" and "late push" and says that the steps are not to scale. No result and no number changed.

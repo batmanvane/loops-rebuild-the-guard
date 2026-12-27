@@ -63,7 +63,7 @@ The reverse holds too (exploratory; Simmons 2026 reports the same for removal wi
 
 \textbf{Random pushes are not always neutral.} In Ouro 2.6B a random push of the same length moves the measure \emph{away} from refusal: on average by 28\%, 75\% and 67\% of the guard after loops 1, 2 and 3, and by 5\% after loop 4. So a push of this size also disturbs the state, and the values for early pushes in this model mix fading with disturbance. In Ouro 1.4B random pushes stay within 10\%, in Huginn within 17\%, and in the two 26B models within 3\% in both directions.
 
-In Huginn nothing measurable is left with 7 or more loops to go. With 3, 1 and 0 to go the push keeps 9\%, 41\% and 77\%.
+In Huginn nothing measurable is left of a push after loop 25 or earlier, with 7 or more of the 32 loops to go. After loops 29, 31 and 32 the push keeps 9\%, 41\% and 77\%.
 
 \subsection{Why it fades: the evidence that remains}
 \begin{figure*}[t]\centering\includegraphics[width=\textwidth]{fig3.pdf}\caption{\label{fig:3}Small networks, five of eight loops left. Left: the guarded state is copied into a random share of positions, medians over networks with normal training. Right: networks trained from the same seed with and without noise on the state.}\end{figure*}
